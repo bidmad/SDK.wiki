@@ -9,7 +9,7 @@ Sample Application Download
 
 # iOS (Objective-C)
 
-Start Guide
+[IOS Start Guide](https://github.com/bidmad/SDK/wiki/IOS-Start-guide)
 
 Sample Project
 
