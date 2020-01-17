@@ -1,17 +1,14 @@
 # Android
 
-###  [Android Start Guide](https://github.com/bidmad/SDK/wiki/Android-SDK---SUB-Page)
-###  [Adnroid X Start Guide](https://github.com/bidmad/SDK/wiki/Android-X-SDK-guide)
+###  [Android Start Guide](https://docs.google.com/document/d/1ejvruXhWMEfxGyv6zpW6uwrfra6BTGxX9vn48vEijaE/edit)
+###  [Adnroid X Start Guide](Not ready)
 
-Sample Project
-
-Sample Application Download
+### [Android Sample](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
+### [Android X Sample](https://drive.google.com/open?id=1jVF7Phh7rdEE4fUGX8E-u-n9zg6RCwDK)
 
 # iOS (Objective-C)
 
 ### [IOS SDK](https://drive.google.com/file/d/1q-Twkz7SH4yfT04mW3eaPXpi78bF_-zR/view?usp=sharing)
-
-Sample Project
 
 # Unity
 
@@ -34,6 +31,3 @@ UnityPackage 빌드 시, 주의사항
   <string>XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK</string>
 
 6. Frameworks and Libraries  > libxml2.tbd 파일을 추가해준다.
-
-
-Sample Project
