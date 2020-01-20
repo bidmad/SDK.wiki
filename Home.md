@@ -10,8 +10,11 @@
 
 # iOS (Objective-C)
 
-###  [[ENG] IOS Start Guide](   )
+###  [[ENG] IOS Start Guide](https://docs.google.com/document/d/16fgWX2DyLZ84y1TvEHYDKViFKYs7aM3EE1jZM3jEGy8/edit?usp=drive_web&ouid=107173144437998592572)
+###  [[KOR] IOS Start Guide](  )
 ### [IOS SDK](https://drive.google.com/file/d/1q-Twkz7SH4yfT04mW3eaPXpi78bF_-zR/view?usp=sharing)
+
+
 
 # Unity
 
