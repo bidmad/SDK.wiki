@@ -2,17 +2,17 @@
 
 ###  [[ENG] Android Start Guide](https://docs.google.com/document/d/1ejvruXhWMEfxGyv6zpW6uwrfra6BTGxX9vn48vEijaE/edit)
 ###  [[KOR] Android Start Guide](https://docs.google.com/document/d/1KdWxCfn0MZhNpMU-jKfJprlt7UfXTo-ukm1M87Q-v50/edit)
-### [Android SDK](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
+### [SDK](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
 
 # Android X
 ### [[ENG] Android X Start Guide](https://docs.google.com/document/d/1-WtU2zVGtqQwV0MJEdoMRGQUe4pNW7z_TCmwf13AT48/edit)
-### [Android X SDK](https://drive.google.com/open?id=1jVF7Phh7rdEE4fUGX8E-u-n9zg6RCwDK)
+### [SDK](https://drive.google.com/open?id=1jVF7Phh7rdEE4fUGX8E-u-n9zg6RCwDK)
 
 # iOS (Objective-C)
 
 ###  [[ENG] IOS Start Guide](https://docs.google.com/document/d/16fgWX2DyLZ84y1TvEHYDKViFKYs7aM3EE1jZM3jEGy8/edit?usp=drive_web&ouid=107173144437998592572)
 ###  [[KOR] IOS Start Guide](  )
-### [IOS SDK](https://docs.google.com/document/d/1DDGsOISlesJagsgrWFvaA8PQHhvREJsE_LxOh-BbNx4/edit?usp=drive_web&ouid=107173144437998592572)
+### [SDK](https://docs.google.com/document/d/1DDGsOISlesJagsgrWFvaA8PQHhvREJsE_LxOh-BbNx4/edit?usp=drive_web&ouid=107173144437998592572)
 
 
 
@@ -20,7 +20,7 @@
 
 ### [[ENG] Unity Start Guide](https://docs.google.com/document/d/1Z-VAZy2uS1L0cJNRCo_JQ0yGC5ZEAkt-gtbHwjtjDbk/edit#)
 
-### [Unity Project Download Link](https://drive.google.com/a/adop.cc/file/d/1TgjAQcusonE_4WI9tGbjQbz-K6Q6ozWU/view?usp=sharing)
+### [Project Download Link](https://drive.google.com/a/adop.cc/file/d/1TgjAQcusonE_4WI9tGbjQbz-K6Q6ozWU/view?usp=sharing)
 
 ### [Unity IOS Update Module](https://drive.google.com/file/d/1xCPPa2P3uIPTnEBR1z8x5d57igpF1bFk/view?usp=sharing)
 
