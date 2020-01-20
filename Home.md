@@ -33,8 +33,8 @@
 3. General에서  BidmadSDK.framework가 반드시, embedded & sign 으로 되어있는지 확인요.
 4. Google Admob 계정을 통해서 해당하는 앱의  ApplicationIdentifier 값 정보를 확인한 후, info.plist에 아래와 같이 추가해준다.
    
- <key>GADApplicationIdentifier</key>
- <string>ca-app-pub-3940256099942544~1458002511</string>
+` <key>GADApplicationIdentifier</key>`
+ `<string>ca-app-pub-3940256099942544~1458002511</string>`
 
 5. Reward 광고 사용시, AppLovin 계정을 통해서 API KEY 값을 확인 후, 아래와 같이 info.plist에 추가해준다.
 
@@ -51,13 +51,13 @@
 3. In General, make sure BidmadSDK.framework is embedded & sign.
 4. Check the ApplicationIdentifier value of the app through the Google Admob account and add the following to info.plist.
 
-ex):   <key>GADApplicationIdentifier</key>
-    <string>ca-app-pub-3940256099942544~1458002511</string>
+   `<key>GADApplicationIdentifier</key>`
+    `<string>ca-app-pub-3940256099942544~1458002511</string>`
 
 5. When using Reward advertisement, check API KEY value through AppLovin account and add it to info.plist as below.
  
 
-ex): `<key>AppLovinSdkKey</key>`
+ `<key>AppLovinSdkKey</key>`
      `<string>XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK</string>`
 
 6. Add Frameworks and Libraries> libxml2.tbd file.
