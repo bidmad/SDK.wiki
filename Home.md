@@ -1,6 +1,6 @@
 # Android
 
-###  [Android Start Guide](https://docs.google.com/document/d/1ejvruXhWMEfxGyv6zpW6uwrfra6BTGxX9vn48vEijaE/edit)
+###  [[ENG] Android Start Guide](https://docs.google.com/document/d/1ejvruXhWMEfxGyv6zpW6uwrfra6BTGxX9vn48vEijaE/edit)
 ###  [Adnroid X Start Guide](Not ready)
 
 ### [Android Sample](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
