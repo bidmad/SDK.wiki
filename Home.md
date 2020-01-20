@@ -38,8 +38,8 @@
 
 5. Reward 광고 사용시, AppLovin 계정을 통해서 API KEY 값을 확인 후, 아래와 같이 info.plist에 추가해준다.
 
-  <key>AppLovinSdkKey</key>
-  <string>XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK</string>
+  `<key>AppLovinSdkKey</key>`
+`<string>XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK</string> `
 
 6. Frameworks and Libraries  > libxml2.tbd 파일을 추가해준다.
 
@@ -57,7 +57,7 @@ ex):   <key>GADApplicationIdentifier</key>
 5. When using Reward advertisement, check API KEY value through AppLovin account and add it to info.plist as below.
  
 
-ex): <key>AppLovinSdkKey</key>
-     <string>XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK</string>
+ex): `<key>AppLovinSdkKey</key>`
+     `<string>XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK</string>`
 
 6. Add Frameworks and Libraries> libxml2.tbd file.
