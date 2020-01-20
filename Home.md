@@ -50,9 +50,14 @@
 2. Add -ObjC to BuildSettings> other link flags.
 3. In General, make sure BidmadSDK.framework is embedded & sign.
 4. Check the ApplicationIdentifier value of the app through the Google Admob account and add the following to info.plist.
-GADApplicationIdentifier ca-app-pub-3940256099942544 ~ 1458002511
+
+ex):   <key>GADApplicationIdentifier</key>
+    <string>ca-app-pub-3940256099942544~1458002511</string>
 
 5. When using Reward advertisement, check API KEY value through AppLovin account and add it to info.plist as below.
-AppLovinSdkKey XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK
+ 
+
+ex): <key>AppLovinSdkKey</key>
+     <string>XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK</string>
 
 6. Add Frameworks and Libraries> libxml2.tbd file.
