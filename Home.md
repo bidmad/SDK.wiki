@@ -4,8 +4,9 @@
 ###  [[KOR] Android Start Guide](https://docs.google.com/document/d/1KdWxCfn0MZhNpMU-jKfJprlt7UfXTo-ukm1M87Q-v50/edit)
 ### [Android SDK](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
 
-
-###  [Adnroid X Start Guide](Not ready)
+# Android X
+###  [[ENG] Adnroid X Start Guide]
+(https://docs.google.com/document/d/1-WtU2zVGtqQwV0MJEdoMRGQUe4pNW7z_TCmwf13AT48/edit)
 ### [Android X SDK](https://drive.google.com/open?id=1jVF7Phh7rdEE4fUGX8E-u-n9zg6RCwDK)
 
 # iOS (Objective-C)
