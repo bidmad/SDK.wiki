@@ -1,13 +1,16 @@
 # Android
 
 ###  [[ENG] Android Start Guide](https://docs.google.com/document/d/1ejvruXhWMEfxGyv6zpW6uwrfra6BTGxX9vn48vEijaE/edit)
-###  [Adnroid X Start Guide](Not ready)
+###  [[KOR] Android Start Guide](https://docs.google.com/document/d/1KdWxCfn0MZhNpMU-jKfJprlt7UfXTo-ukm1M87Q-v50/edit)
+### [Android SDK](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
 
-### [Android Sample](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
-### [Android X Sample](https://drive.google.com/open?id=1jVF7Phh7rdEE4fUGX8E-u-n9zg6RCwDK)
+
+###  [Adnroid X Start Guide](Not ready)
+### [Android X SDK](https://drive.google.com/open?id=1jVF7Phh7rdEE4fUGX8E-u-n9zg6RCwDK)
 
 # iOS (Objective-C)
 
+###  [[ENG] IOS Start Guide](   )
 ### [IOS SDK](https://drive.google.com/file/d/1q-Twkz7SH4yfT04mW3eaPXpi78bF_-zR/view?usp=sharing)
 
 # Unity
