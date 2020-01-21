@@ -12,7 +12,7 @@
 
 # iOS (Objective-C)
 
-###  [[ENG] IOS Start Guide](https://docs.google.com/document/d/16fgWX2DyLZ84y1TvEHYDKViFKYs7aM3EE1jZM3jEGy8/edit?usp=drive_web&ouid=107173144437998592572)
+###  [[ENG] IOS Start Guide](https://docs.google.com/document/d/16bEK2-c8JIjjkmUY68D6fZJd1IJAfrmUQ7o34U-IgXA/edit)
 ###  [[KOR] IOS Start Guide](  )
 ### [SDK](https://docs.google.com/document/d/1DDGsOISlesJagsgrWFvaA8PQHhvREJsE_LxOh-BbNx4/edit?usp=drive_web&ouid=107173144437998592572)
 
