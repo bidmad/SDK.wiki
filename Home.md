@@ -1,6 +1,6 @@
 # Android
 
-###  [[ENG] Android Start Guide](https://docs.google.com/document/d/1ejvruXhWMEfxGyv6zpW6uwrfra6BTGxX9vn48vEijaE/edit)
+###  [[ENG] Android Start Guide](https://docs.google.com/document/d/1YHvi-8ZivepTYdmfmPmSZlD6SEfI_EaBhBe2DswLl-U/edit)
 ###  [[KOR] Android Start Guide](https://docs.google.com/document/d/1xrToEAdyct7ro341RTVcLqRyTUowvCOQCB_1u1XqI84/edit)
 ### [SDK](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
 
