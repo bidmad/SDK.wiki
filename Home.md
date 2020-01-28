@@ -1,14 +1,14 @@
-# Android
+# Android( Updated 2020.01.28. )
 
 ###  [[ENG] Android Start Guide](https://docs.google.com/document/d/1YHvi-8ZivepTYdmfmPmSZlD6SEfI_EaBhBe2DswLl-U/edit)
 ###  [[KOR] Android Start Guide](https://docs.google.com/document/d/1xrToEAdyct7ro341RTVcLqRyTUowvCOQCB_1u1XqI84/edit)
-### [SDK](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
+### [SDK](https://drive.google.com/open?id=1JYd3pqcnm-mjCMdIry6fecyzI5oxR7cK)
 
-# Android X
+# Android X ( Updated 2020.01.28. )
 ### [[ENG] Android X Start Guide](https://docs.google.com/document/d/1-WtU2zVGtqQwV0MJEdoMRGQUe4pNW7z_TCmwf13AT48/edit)
 ### [[KOR] Android X Start Guide](https://docs.google.com/document/d/18f9QPL33sf0Hnny8GbklXMUTo3byIethwJ23HAex8UY/edit)
 
-### [SDK](https://drive.google.com/open?id=1jVF7Phh7rdEE4fUGX8E-u-n9zg6RCwDK)
+### [SDK](https://drive.google.com/open?id=1BGl8v3bShqTunCYyfONkysEbbiTeO1FO)
 
 # iOS (Objective-C)
 
