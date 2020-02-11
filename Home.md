@@ -29,3 +29,21 @@
 
 ### [Unity IOS Update Module](https://drive.google.com/file/d/1xCPPa2P3uIPTnEBR1z8x5d57igpF1bFk/view?usp=sharing)
 
+
+[Notice] UnityPackage builde set up
+
+1. BuildSettings > Bitcode = NO 설정할 것.
+2. BuildSettings > other link flags 에 -ObjC 추가할 것.
+3. General에서  BidmadSDK.framework가 반드시, embedded & sign 으로 되어있는지 확인요.
+4. Google Admob 계정을 통해서 해당하는 앱의  ApplicationIdentifier 값 정보를 확인한 후, info.plist에 아래와 같이 추가해준다.
+   
+` <key>GADApplicationIdentifier</key>`
+ `<string>ca-app-pub-3940256099942544~1458002511</string>`
+
+5. Reward 광고 사용시, AppLovin 계정을 통해서 API KEY 값을 확인 후, 아래와 같이 info.plist에 추가해준다.
+
+  `<key>AppLovinSdkKey</key>`
+`<string>XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK</string> `
+
+6. Frameworks and Libraries  > libxml2.tbd 파일을 추가해준다.
+
