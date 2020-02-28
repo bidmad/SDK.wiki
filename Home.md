@@ -31,6 +31,13 @@
 ### [Unity IOS Update Module](https://drive.google.com/file/d/1UI33dywIJtoRFIL9ce7GoFuaa7MRAmf4/view?usp=sharing)
 
 
+### [Unity 5.6.X 버전 - AndroidX,iOS](https://drive.google.com/file/d/1RZOs4hA11X726bhB1tz3OBAkaEJQklzQ/view?usp=sharing)
+
+### [Unity 5.6.X 버전 - Android,iOS](https://drive.google.com/file/d/11nubM2DXiR-uADMIey9cb27WDoEsOpAH/view?usp=sharing)
+
+
+
+
 [참고] UnityPackage builde set up
 
 1. BuildSettings > Bitcode = NO 설정할 것.
