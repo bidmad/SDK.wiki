@@ -21,8 +21,11 @@
 
 # Unity
 
-### [Project Download - Android, 2020.01.29](https://drive.google.com/open?id=1JYd3pqcnm-mjCMdIry6fecyzI5oxR7cK)
-### [Project Download - Android X, 2020.01.29](https://drive.google.com/open?id=1BGl8v3bShqTunCYyfONkysEbbiTeO1FO)
+### [Unity 2019/2018/2017 - Android, 2020.03.02](https://drive.google.com/open?id=1JYd3pqcnm-mjCMdIry6fecyzI5oxR7cK)
+### [Unity 2019/2018/2017 - Android X, 2020.03.02](https://drive.google.com/open?id=1BGl8v3bShqTunCYyfONkysEbbiTeO1FO)
+
+[참고] UnityPackage builde set up - Android
+1. 2017에서 사용 시 Android Manifest.xml에서 android:icon="@mipmap/app_icon" 을        android:icon="@drawable/app_icon"로 변경
 
 ### [[ENG] Unity Start Guide](https://docs.google.com/document/d/17xRYSuqU718rgscnKS5q6Bwkqs4l2RFhG04osdnj6fA/edit#heading=h.198j0ni4x5hv)
 
@@ -36,9 +39,7 @@
 ### [Unity 5.6.X 버전 - Android,iOS](https://drive.google.com/file/d/11nubM2DXiR-uADMIey9cb27WDoEsOpAH/view?usp=sharing)
 
 
-
-
-[참고] UnityPackage builde set up
+[참고] UnityPackage builde set up - iOS
 
 1. BuildSettings > Bitcode = NO 설정할 것.
 2. BuildSettings > other link flags 에 -ObjC 추가할 것.
