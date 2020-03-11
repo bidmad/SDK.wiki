@@ -28,9 +28,9 @@
 [참고] UnityPackage builde set up - AOS
 1. 2017에서 사용 시 Android Manifest.xml에서 android:icon="@mipmap/app_icon" 을        android:icon="@drawable/app_icon"로 변경
 
-### [Unity 5.6.X 버전 - AndroidX,iOS](https://drive.google.com/file/d/1RZOs4hA11X726bhB1tz3OBAkaEJQklzQ/view?usp=sharing)
+### [Unity 5.6.X 버전 - AndroidX,iOS](https://drive.google.com/file/d/1_fw9PRV_6QojFZCMd7vN1oBXNjWpDrsd/view?usp=sharing)
 
-### [Unity 5.6.X 버전 - Android,iOS](https://drive.google.com/file/d/11nubM2DXiR-uADMIey9cb27WDoEsOpAH/view?usp=sharing)
+### [Unity 5.6.X 버전 - Android,iOS](https://drive.google.com/file/d/19Hp6-QCu9D9-FCROWWEUd1RPZc63rbLy/view?usp=sharing)
 
 
 [참고] UnityPackage builde set up - iOS
