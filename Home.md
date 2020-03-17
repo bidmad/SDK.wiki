@@ -1,10 +1,10 @@
-# Android( Updated 2020.03.11. )
+# Android( Updated 2020.03.17. )
 
 ###  [[ENG] Android Start Guide](https://docs.google.com/document/d/1YHvi-8ZivepTYdmfmPmSZlD6SEfI_EaBhBe2DswLl-U/edit)
 ###  [[KOR] Android Start Guide](https://docs.google.com/document/d/1xrToEAdyct7ro341RTVcLqRyTUowvCOQCB_1u1XqI84/edit)
 ### [SDK](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
 
-# Android X ( Updated 2020.03.11. )
+# Android X ( Updated 2020.03.17. )
 ### [[ENG] Android X Start Guide](https://docs.google.com/document/d/1-WtU2zVGtqQwV0MJEdoMRGQUe4pNW7z_TCmwf13AT48/edit)
 ### [[KOR] Android X Start Guide](https://docs.google.com/document/d/18f9QPL33sf0Hnny8GbklXMUTo3byIethwJ23HAex8UY/edit)
 
@@ -24,16 +24,14 @@
 
 ### [Unity 2019/2018/2017 - Android, 2020.03.11](https://drive.google.com/open?id=1JYd3pqcnm-mjCMdIry6fecyzI5oxR7cK)
 ### [Unity 2019/2018/2017 - Android X, 2020.03.11](https://drive.google.com/open?id=1BGl8v3bShqTunCYyfONkysEbbiTeO1FO)
-
-### [Unity - iOS, 2020.03.17](https://drive.google.com/file/d/1gk0Lojy2KnO66yNyZoQQ7orGMNlEqYYL/view?usp=sharing)
-
 [참고] UnityPackage builde set up - AOS
 1. 2017에서 사용 시 Android Manifest.xml에서 android:icon="@mipmap/app_icon" 을        android:icon="@drawable/app_icon"로 변경
 
-### [Unity 5.6.X 버전 - AndroidX,iOS](https://drive.google.com/file/d/1_fw9PRV_6QojFZCMd7vN1oBXNjWpDrsd/view?usp=sharing)
+### [Unity 5.6.X 버전 - AndroidX](https://drive.google.com/file/d/1_fw9PRV_6QojFZCMd7vN1oBXNjWpDrsd/view?usp=sharing)
 
-### [Unity 5.6.X 버전 - Android,iOS](https://drive.google.com/file/d/19Hp6-QCu9D9-FCROWWEUd1RPZc63rbLy/view?usp=sharing)
+### [Unity 5.6.X 버전 - Android](https://drive.google.com/file/d/19Hp6-QCu9D9-FCROWWEUd1RPZc63rbLy/view?usp=sharing)
 
+### [Unity - iOS, 2020.03.17](https://drive.google.com/file/d/1gk0Lojy2KnO66yNyZoQQ7orGMNlEqYYL/view?usp=sharing)
 
 [참고] UnityPackage builde set up - iOS
 
