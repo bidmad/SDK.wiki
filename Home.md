@@ -22,15 +22,15 @@
 # Unity
 ### [[ENG] Unity Start Guide](https://docs.google.com/document/d/17xRYSuqU718rgscnKS5q6Bwkqs4l2RFhG04osdnj6fA/edit#heading=h.198j0ni4x5hv)
 
-### [Unity 2019/2018/2017 - Android, 2020.03.11](https://drive.google.com/open?id=1JYd3pqcnm-mjCMdIry6fecyzI5oxR7cK)
-### [Unity 2019/2018/2017 - Android X, 2020.03.11](https://drive.google.com/open?id=1BGl8v3bShqTunCYyfONkysEbbiTeO1FO)
+#Android
+### [Unity 2019/2018/2017 - Android, 2020.03.17](https://drive.google.com/open?id=1JYd3pqcnm-mjCMdIry6fecyzI5oxR7cK)
+### [Unity 2019/2018/2017 - Android X, 2020.03.17](https://drive.google.com/open?id=1BGl8v3bShqTunCYyfONkysEbbiTeO1FO)
+### [Unity 5.6 - Android, 2020.03.17](https://drive.google.com/open?id=1_s3qHm6GwNX-T9uDkXh1Tq9ql3D3K9qp)
+### [Unity 5.6 - AndroidX, 2020.03.17](https://drive.google.com/open?id=1M9DUdFhiWSlmSWPWAQGWQFTqc2xLWKHU)
 [참고] UnityPackage builde set up - AOS
 1. 2017에서 사용 시 Android Manifest.xml에서 android:icon="@mipmap/app_icon" 을        android:icon="@drawable/app_icon"로 변경
 
-### [Unity 5.6.X 버전 - AndroidX](https://drive.google.com/file/d/1_fw9PRV_6QojFZCMd7vN1oBXNjWpDrsd/view?usp=sharing)
-
-### [Unity 5.6.X 버전 - Android](https://drive.google.com/file/d/19Hp6-QCu9D9-FCROWWEUd1RPZc63rbLy/view?usp=sharing)
-
+#iOS
 ### [Unity - iOS, 2020.03.17](https://drive.google.com/file/d/1gk0Lojy2KnO66yNyZoQQ7orGMNlEqYYL/view?usp=sharing)
 
 [참고] UnityPackage builde set up - iOS
