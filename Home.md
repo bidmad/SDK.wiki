@@ -32,6 +32,7 @@
 
 ### *iOS Part
 ### [Unity - iOS, 2020.03.17](https://drive.google.com/file/d/1gk0Lojy2KnO66yNyZoQQ7orGMNlEqYYL/view?usp=sharing)
+### [Unity - iOS, 2020.04.24](https://drive.google.com/file/d/1ItDdLGu1dKuppnzPhuV08FAlQMPpbuMr/view?usp=sharing)
 
 [참고] UnityPackage builde set up - iOS
 
