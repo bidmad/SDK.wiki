@@ -20,7 +20,7 @@
 
 
 # Unity
-### [[ENG] Unity Start Guide](https://docs.google.com/document/d/17xRYSuqU718rgscnKS5q6Bwkqs4l2RFhG04osdnj6fA/edit#heading=h.198j0ni4x5hv)
+### [[ENG] Unity Start Guide](https://drive.google.com/open?id=1qL1mU8XXa_2epTyQ93oqY3EBLuw_Dr5bvDoQ5FgXMNA)
 
 ### *Android Part
 ### [Unity 2019/2018/2017 - Android, 2020.04.24](https://drive.google.com/open?id=1JYd3pqcnm-mjCMdIry6fecyzI5oxR7cK)
