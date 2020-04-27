@@ -1,10 +1,10 @@
-# Android( Updated 2020.04.24. )
+# Android( Updated 2020.04.27. )
 
 ###  [[ENG] Android Start Guide](https://docs.google.com/document/d/1YHvi-8ZivepTYdmfmPmSZlD6SEfI_EaBhBe2DswLl-U/edit)
 ###  [[KOR] Android Start Guide](https://docs.google.com/document/d/1xrToEAdyct7ro341RTVcLqRyTUowvCOQCB_1u1XqI84/edit)
 ### [SDK](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
 
-# Android X ( Updated 2020.04.24. )
+# Android X ( Updated 2020.04.27. )
 ### [[ENG] Android X Start Guide](https://docs.google.com/document/d/1-WtU2zVGtqQwV0MJEdoMRGQUe4pNW7z_TCmwf13AT48/edit)
 ### [[KOR] Android X Start Guide](https://docs.google.com/document/d/18f9QPL33sf0Hnny8GbklXMUTo3byIethwJ23HAex8UY/edit)
 
@@ -23,8 +23,8 @@
 ### [[ENG] Unity Start Guide](https://drive.google.com/open?id=1qL1mU8XXa_2epTyQ93oqY3EBLuw_Dr5bvDoQ5FgXMNA)
 
 ### *Android Part
-### [Unity 2019/2018/2017 - Android, 2020.04.24](https://drive.google.com/open?id=1JYd3pqcnm-mjCMdIry6fecyzI5oxR7cK)
-### [Unity 2019/2018/2017 - Android X, 2020.04.24](https://drive.google.com/open?id=1BGl8v3bShqTunCYyfONkysEbbiTeO1FO)
+### [Unity 2019/2018/2017 - Android, 2020.04.27](https://drive.google.com/open?id=1JYd3pqcnm-mjCMdIry6fecyzI5oxR7cK)
+### [Unity 2019/2018/2017 - Android X, 2020.04.27](https://drive.google.com/open?id=1BGl8v3bShqTunCYyfONkysEbbiTeO1FO)
 ### [Unity 5.6 - Android, 2020.03.17](https://drive.google.com/open?id=1_s3qHm6GwNX-T9uDkXh1Tq9ql3D3K9qp)
 ### [Unity 5.6 - AndroidX, 2020.03.17](https://drive.google.com/open?id=1M9DUdFhiWSlmSWPWAQGWQFTqc2xLWKHU)
 [참고] UnityPackage builde set up - AOS
