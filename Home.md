@@ -14,8 +14,8 @@
 
 ###  [[ENG] IOS Start Guide](https://drive.google.com/file/d/1KJIiPiUaWpQHDnqSdJzLFGbDAk7ys5XZ/view?usp=sharing)
 ###  [[KOR] IOS Start Guide](https://drive.google.com/file/d/1KJIiPiUaWpQHDnqSdJzLFGbDAk7ys5XZ/view?usp=sharing)
-### [SDK](https://drive.google.com/file/d/1486Qs5DugdkRSADIwTCo0NlQ23jG2-nP/view?usp=sharing)
-### [샘플예제 ](https://drive.google.com/file/d/1THTtUUBYuAykDEEYXxa3NWNmVqeaOYQw/view?usp=sharing)
+### [SDK](https://drive.google.com/file/d/1jnn6OJO8T4LKvbdrIUPhKDME2OYC2cob/view?usp=sharing)
+### [샘플예제 ](https://drive.google.com/file/d/1PPzaV9gWNKxSDlDyqMlMdTDHT0JSwvnS/view?usp=sharing)
 
 
 
