@@ -56,6 +56,7 @@
 1. BuildSettings> Bitcode = NO Set it.
 2. Add -ObjC to BuildSettings> other link flags.
 3. In General, make sure BidmadSDK.framework is embedded & sign.
+   In General, make sure MoPub.framework is embedded & sign. too.
 4. Check the ApplicationIdentifier value of the app through the Google Admob account and add the following to info.plist.
 
    `<key>GADApplicationIdentifier</key>`
