@@ -1,10 +1,11 @@
 # Android( Updated 2020.04.27. )
 
-###  [[ENG] Android Start Guide](https://docs.google.com/document/d/1YHvi-8ZivepTYdmfmPmSZlD6SEfI_EaBhBe2DswLl-U/edit)
+###  [[ENG] Android Setting Guide](https://docs.google.com/document/d/1s-UWpMr01SMYkzm64ouiUVWG5J0PBvygnl_w3ULGGx0/edit?usp=sharing)
+###  [[ENG] Android API Document](https://docs.google.com/document/d/1GZLw1Tr6NSuIrK98UioDFtDyVhIdlgk7KTfMaWZz1D8/edit?usp=sharing)
 ###  [[KOR] Android Setting Guide](https://docs.google.com/document/d/1Y_AfCRJUOWWle1wiCRWAyhz1fBXngH2x4K0_zyfpQYM/edit?usp=sharing)
 ###  [[KOR] Android API Document](https://docs.google.com/document/d/1d0cntF3T8NlKLWLWjbB-hICF2qIa9bcZXnYsIEFsW8E/edit#)
-### [Android SDK](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
-### [AndroidX SDK](https://drive.google.com/open?id=1jVF7Phh7rdEE4fUGX8E-u-n9zg6RCwDK)
+### [Android SDK&Sample](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
+### [AndroidX SDK&Sample](https://drive.google.com/open?id=1jVF7Phh7rdEE4fUGX8E-u-n9zg6RCwDK)
 
 # iOS (Objective-C)
 
