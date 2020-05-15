@@ -37,7 +37,7 @@
 
 1. BuildSettings > Bitcode = NO 설정할 것.
 2. BuildSettings > other link flags 에 -ObjC 추가할 것.
-3. General에서  BidmadSDK.framework가 반드시, embedded & sign 으로 되어있는지 확인요.
+3. General에서  BidmadSDK.framework, MoPub.framework가 반드시, embedded & sign 으로 되어있는지 확인요.
 4. Google Admob 계정을 통해서 해당하는 앱의  ApplicationIdentifier 값 정보를 확인한 후, info.plist에 아래와 같이 추가해준다.
    
 ` <key>GADApplicationIdentifier</key>`
