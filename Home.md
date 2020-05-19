@@ -30,29 +30,33 @@
 1. 2017에서 사용 시 Android Manifest.xml에서 android:icon="@mipmap/app_icon" 을        android:icon="@drawable/app_icon"로 변경
 
 ### *iOS Part
-### [Unity - iOS, 2020.03.17](https://drive.google.com/file/d/1gk0Lojy2KnO66yNyZoQQ7orGMNlEqYYL/view?usp=sharing)
-### [Unity - iOS, 2020.04.24](https://drive.google.com/file/d/1ItDdLGu1dKuppnzPhuV08FAlQMPpbuMr/view?usp=sharing)
-
+### [Unity - iOS, 2020.05.19](https://drive.google.com/open?id=1o9jQGGiOQkMK3SZapks9b3qxPcLbbFRr)
+### [MoPub 프레임워크 다운로드](https://drive.google.com/open?id=1qDftwZLoH4HpAIyOBlV9X0MxRB7Ueyhd)
 [참고] UnityPackage builde set up - iOS
 
-1. BuildSettings > Bitcode = NO 설정할 것.
-2. BuildSettings > other link flags 에 -ObjC 추가할 것.
-3. General에서  BidmadSDK.framework, MoPub.framework가 반드시, embedded & sign 으로 되어있는지 확인요.
-4. Google Admob 계정을 통해서 해당하는 앱의  ApplicationIdentifier 값 정보를 확인한 후, info.plist에 아래와 같이 추가해준다.
+1. Unity에서 xcode 프로젝트 생성을 완료하고 난 이후, 위의 MoPub프레임워크 다운로드 경로를 통해서 다운받은 MoPub.framework 파일을
+프로젝트 > Frameworks > Plugins > iOS > Bidmad 폴더에 복사 붙여 넣는다. 
+2.  Xcode > General >Frameworks, Libraries and embedded Content 항목의 '+' 버튼을 클릭하여 'Add Others..' 셀렉트 버튼을 통해 
+1번에서 복사해둔 MoPub.framework 파일 경로로 들어가 추가해 준다.
+
+3. BuildSettings > Bitcode = NO 설정할 것.
+4. BuildSettings > other link flags 에 -ObjC 추가할 것.
+5. General에서  BidmadSDK.framework, MoPub.framework가 반드시, embedded & sign 으로 되어있는지 확인요.
+6. Google Admob 계정을 통해서 해당하는 앱의  ApplicationIdentifier 값 정보를 확인한 후, info.plist에 아래와 같이 추가해준다.
    
 ` <key>GADApplicationIdentifier</key>`
  `<string>ca-app-pub-3940256099942544~1458002511</string>`
 
-5. Reward 광고 사용시, AppLovin 계정을 통해서 API KEY 값을 확인 후, 아래와 같이 info.plist에 추가해준다.
+7. Reward 광고 사용시, AppLovin 계정을 통해서 API KEY 값을 확인 후, 아래와 같이 info.plist에 추가해준다.
 
   `<key>AppLovinSdkKey</key>`
 `<string>XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK</string> `
 
-6. Frameworks and Libraries  > libxml2.tbd 파일을 추가해준다.
+8. Frameworks and Libraries  > libxml2.tbd 파일을 추가해준다.
 
 [Notes] On building UnityPackage
 
-1. BuildSettings> Bitcode = NO Set it.
+. BuildSettings> Bitcode = NO Set it.
 2. Add -ObjC to BuildSettings> other link flags.
 3. In General, make sure BidmadSDK.framework is embedded & sign.
    In General, make sure MoPub.framework is embedded & sign. too.
