@@ -53,6 +53,7 @@
 `<string>XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK</string> `
 
 8. Frameworks and Libraries  > libxml2.tbd 파일을 추가해준다.
+9. FBAudienceNetwork.framework 파일이 혹시 Plugin>iOS>Bidmad 폴더안에 있을 경우, 반드시 삭제한다.
 
 [Notes] On building UnityPackage
 
