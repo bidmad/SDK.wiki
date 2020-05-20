@@ -32,7 +32,7 @@
 ### *iOS Part
 ### [Unity - iOS, 2020.05.19](https://drive.google.com/open?id=1o9jQGGiOQkMK3SZapks9b3qxPcLbbFRr)
 ### [MoPub 프레임워크 다운로드](https://drive.google.com/open?id=1qDftwZLoH4HpAIyOBlV9X0MxRB7Ueyhd)
-[참고] UnityPackage builde set up - iOS
+[가이드] UnityPackage builde set up - iOS
 
 1. Unity에서 xcode 프로젝트 생성을 완료하고 난 이후, 위의 MoPub프레임워크 다운로드 경로를 통해서 다운받은 MoPub.framework 파일을
 프로젝트 > Frameworks > Plugins > iOS > Bidmad 폴더에 복사 붙여 넣는다. 
