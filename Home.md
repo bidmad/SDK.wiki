@@ -57,24 +57,24 @@
 
 [Notes] On building UnityPackage
 
-1.After completing the creation of the xcode project in Unity, copy and paste the MoPub.framework file downloaded through the MoPub framework download path above to the Project> Frameworks> Plugins> iOS> Bidmad folder.
+1. After completing the creation of the xcode project in Unity, copy and paste the MoPub.framework file downloaded through the MoPub framework download path above to the Project> Frameworks> Plugins> iOS> Bidmad folder.
 
-2.Click the '+' button of Xcode> General> Frameworks, Libraries and embedded Content, and add it to the path of the MoPub.framework file copied in step 1 through the 'Add Others ..' select button.
+2. Click the '+' button of Xcode> General> Frameworks, Libraries and embedded Content, and add it to the path of the MoPub.framework file copied in step 1 through the 'Add Others ..' select button.
 
-3.Set BuildSettings> Bitcode = NO.
+3. Set BuildSettings> Bitcode = NO.
 
-4.Add -ObjC to BuildSettings> other link flags.
+4. Add -ObjC to BuildSettings> other link flags.
 
-5.In General, check if BidmadSDK.framework and MoPub.framework are embedded & sign.
+5. In General, check if BidmadSDK.framework and MoPub.framework are embedded & sign.
 
-6.Check the ApplicationIdentifier value information of the corresponding app through the Google Admob account, and add it to info.plist as shown below.
+6. Check the ApplicationIdentifier value information of the corresponding app through the Google Admob account, and add it to info.plist as shown below.
 
 <key> GADApplicationIdentifier </ key> <string> ca-app-pub-3940256099942544 ~ 1458002511 </ string>
 
-7.When using Reward Ad, check the API KEY value through AppLovin account and add it to info.plist as below.
+7. When using Reward Ad, check the API KEY value through AppLovin account and add it to info.plist as below.
 <key> AppLovinSdkKey </ key> <string> XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK </ string>
 
-8.Frameworks and Libraries> Add libxml2.tbd file.
-9.If the FBAudienceNetwork.framework file is in the Plugin> iOS> Bidmad folder, be sure to delete it.
+8. Frameworks and Libraries> Add libxml2.tbd file.
+9. If the FBAudienceNetwork.framework file is in the Plugin> iOS> Bidmad folder, be sure to delete it.
 
 
