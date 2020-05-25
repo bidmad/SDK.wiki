@@ -54,7 +54,8 @@
 
 8. Frameworks and Libraries  > libxml2.tbd 파일을 추가해준다.
 9. FBAudienceNetwork.framework 파일이 혹시 Plugin>iOS>Bidmad 폴더안에 있을 경우, 반드시 삭제한다.
-10.테스트 코드로 광고 테스트하기 
+
+10. 테스트 코드로 광고 테스트하기 
 
 [banner setTestDevice:@"b763d82d5e9bed4d0d235b490e6b81e6"];
 [interstitial setTestDevice:@"b763d82d5e9bed4d0d235b490e6b81e6"];
