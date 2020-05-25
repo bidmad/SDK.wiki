@@ -68,7 +68,7 @@
 
 <Google> To get test ads on this device, set: GADMobileAds.sharedInstance.requestConfiguration.testDeviceIdentifiers = @[ @"b763d82d5e9bed4d0d235b490e6b81e6" ];
 
-setTestDevice를 부르지 않고, AdMob 실 광고를 호출할 경우 계정이 중지될 수 있으니, 테스트 시 반드시 호출해 주시고, 실제 앱이 배포될 시 주석 처리 해주시기 바랍니다.
+setTestDevice를 부르지 않고, AdMob 실 광고를 호출할 경우 계정이 중지될 수 있으니, 테스트 시 반드시 호출해 주시고, 실제 앱이 배포될 시 위의 코드를 삭제해주시기 바랍니다.
 
 
 [Notes] On building UnityPackage
