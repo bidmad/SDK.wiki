@@ -57,8 +57,11 @@
 
 10. 테스트 코드로 광고 테스트하기 
 
+예제):
 [banner setTestDevice:@"b763d82d5e9bed4d0d235b490e6b81e6"];
+
 [interstitial setTestDevice:@"b763d82d5e9bed4d0d235b490e6b81e6"];
+
 [rewardVideo1 setTestDevice:@"b763d82d5e9bed4d0d235b490e6b81e6"];
 
 최초에 위의 함수를 부르지않은 상태에서 앱을 Running 시키게되면, Xcode 하단 로그창에 아래와 같은 메시지가 뜹니다. testDeviceIdentifiers 안에 있는 디바이스 아이디를 얻어 위의 각각의 함수(배너,전면,리워드 광고에 따라서) 에 세팅합니다.
