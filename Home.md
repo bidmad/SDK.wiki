@@ -93,4 +93,16 @@ setTestDevice를 부르지 않고, AdMob 실 광고를 호출할 경우 계정�
 8. Frameworks and Libraries> Add libxml2.tbd file.
 9. If the FBAudienceNetwork.framework file is in the Plugin> iOS> Bidmad folder, be sure to delete it.
 
+10. Test your ad with test code
 
+Example): [banner setTestDevice: @ "b763d82d5e9bed4d0d235b490e6b81e6"];
+
+[interstitial setTestDevice: @ "b763d82d5e9bed4d0d235b490e6b81e6"];
+
+[rewardVideo1 setTestDevice: @ "b763d82d5e9bed4d0d235b490e6b81e6"];
+
+If you first run the app without calling the above function, the following message will appear in the Xcode bottom log window. Get the device ID in testDeviceIdentifiers and set it in each of the above functions (according to banner, front, and reward ads).
+
+To get test ads on this device, set: GADMobileAds.sharedInstance.requestConfiguration.testDeviceIdentifiers = @ [@ "b763d82d5e9bed4d0d235b490e6b81e6"];
+
+If you call AdMob real ads without calling setTestDevice, your account may be blocked, so be sure to call during testing, and delete the above code when the actual app is distributed.
