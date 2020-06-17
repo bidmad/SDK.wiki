@@ -28,7 +28,7 @@ There are two ways to distinguish the two versions.
    Check whether **androidx** is included in the return string by calling the function below.
 
    ```
-   	Common.getSDKVersion()
+   Common.getSDKVersion()
    ```
 
 ----
@@ -42,9 +42,9 @@ Please migrate the project to AndroidX or remove the SDK related to Vungle descr
 *Check the build.gradle file for Android Studio users and mainTemplate.gradle file for Unity Editor users.
 
 ```
-	implementation 'com.google.ads.mediation:vungle:6.3.24.1'
-	implementation 'com.vungle:publisher-sdk-android:6.3.24'
-	implementation 'com.mopub.mediation:vungle:6.3.24.0'
+implementation 'com.google.ads.mediation:vungle:6.3.24.1'
+implementation 'com.vungle:publisher-sdk-android:6.3.24'
+implementation 'com.mopub.mediation:vungle:6.3.24.0'
 ```
 
 -----
