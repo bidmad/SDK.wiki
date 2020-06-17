@@ -53,7 +53,7 @@ Vungle 6.5버전은 AndroidX를 지원하므로 Android 환경에서는 더 이�
 
 **_AndroidX 버전 사용자 조치사항_**
 
-AndroidX 사용자시라면 [가이드](https://github.com/bidmad/SDK/wiki/1.8.x----1.9.2-Update-Guide)를 따라 BidmadSDK 1.9.2 버전을 적용해주세요.
+AndroidX 사용자시라면 [가이드](https://github.com/bidmad/SDK/wiki/1.8.x----1.9.2-Update-Guide%5BKOR%5D)를 따라 BidmadSDK 1.9.2 버전을 적용해주세요.
 
 
 
