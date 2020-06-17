@@ -30,7 +30,7 @@ BidmadSDK는 Android 버전과 AndroidX 버전을 지원하고 있습니다.
    아래의 Function을 호출하여 return String에 **androidx** 포함여부를 확인합니다.
 
    ```
-   	Common.getSDKVersion()
+   Common.getSDKVersion()
    ```
 
 ----
@@ -44,9 +44,9 @@ Vungle 6.5버전은 AndroidX를 지원하므로 Android 환경에서는 더 이�
 *Android Studio 사용자의 경우 build.gradle, Unity Editor 사용자의 경우 mainTemplate.gradle 파일을 확인.
 
 ```
-	implementation 'com.google.ads.mediation:vungle:6.3.24.1'
-	implementation 'com.vungle:publisher-sdk-android:6.3.24'
-	implementation 'com.mopub.mediation:vungle:6.3.24.0'
+implementation 'com.google.ads.mediation:vungle:6.3.24.1'
+implementation 'com.vungle:publisher-sdk-android:6.3.24'
+implementation 'com.mopub.mediation:vungle:6.3.24.0'
 ```
 
 -----
