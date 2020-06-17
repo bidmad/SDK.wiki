@@ -35,7 +35,7 @@ BidmadSDK는 Android 버전과 AndroidX 버전을 지원하고 있습니다.
 
 ----
 
-### **_Android 버전 사용자_**
+### **_Android 버전 사용자 조치사항_**
 
 Vungle 6.5버전은 AndroidX를 지원하므로 Android 환경에서는 더 이상 Vungle 네트워크를 이용하실 수 없습니다.
 
@@ -51,7 +51,7 @@ Vungle 6.5버전은 AndroidX를 지원하므로 Android 환경에서는 더 이�
 
 -----
 
-**_AndroidX 버전 사용자_**
+**_AndroidX 버전 사용자 조치사항_**
 
 AndroidX 사용자시라면 [가이드](https://github.com/bidmad/SDK/wiki/1.8.x----1.9.2-Update-Guide)를 따라 BidmadSDK 1.9.2 버전을 적용해주세요.
 
