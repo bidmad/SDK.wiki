@@ -20,7 +20,7 @@ BidmadSDK는 Android 버전과 AndroidX 버전을 지원하고 있습니다.
 
    ```
    BidmadSDK-1.9.2-androidx-release.aar 	-> AndroidX 지원 버전
-   BidmadSDK-1.9.2-release.aar 					-> Android 지원 버전
+   BidmadSDK-1.9.2-release.aar 			-> Android 지원 버전
    ```
 
    
