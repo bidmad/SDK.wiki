@@ -51,5 +51,5 @@ Please migrate the project to AndroidX or remove the SDK related to Vungle descr
 
 **_AndroidX version guide_**
 
-If you are an AndroidX user, please follow the [Guide](https://github.com/bidmad/SDK/wiki/1.8.x----1.9.2-Update-Guide) and apply the BidmadSDK 1.9.2 version.
+If you are an AndroidX user, please follow the [Guide](https://github.com/bidmad/SDK/wiki/1.8.x----1.9.2-Update-Guide%5BENG%5D) and apply the BidmadSDK 1.9.2 version.
 
