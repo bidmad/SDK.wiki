@@ -1,11 +1,11 @@
-# Android( Updated 2020.04.27. )
+# Android( Updated 2020.06.17. )
 
 ###  [[ENG] Android Setting Guide](https://docs.google.com/document/d/1s-UWpMr01SMYkzm64ouiUVWG5J0PBvygnl_w3ULGGx0/edit?usp=sharing)
 ###  [[ENG] Android Document](https://docs.google.com/document/d/1GZLw1Tr6NSuIrK98UioDFtDyVhIdlgk7KTfMaWZz1D8/edit?usp=sharing)
 ###  [[KOR] Android Setting Guide](https://docs.google.com/document/d/1Y_AfCRJUOWWle1wiCRWAyhz1fBXngH2x4K0_zyfpQYM/edit?usp=sharing)
 ###  [[KOR] Android Document](https://docs.google.com/document/d/1d0cntF3T8NlKLWLWjbB-hICF2qIa9bcZXnYsIEFsW8E/edit#)
-### [Android SDK&Sample](https://drive.google.com/open?id=15Wbl325z6YGJCL8pPwtCPOMaUWqcXPR9)
-### [AndroidX SDK&Sample](https://drive.google.com/open?id=1jVF7Phh7rdEE4fUGX8E-u-n9zg6RCwDK)
+### [Android SDK&Sample](https://drive.google.com/file/d/16Nlp0zH7fstf3QeZj4Zr-x6P2biyFfcf/view?usp=sharing)
+### [AndroidX SDK&Sample](https://drive.google.com/file/d/1Szeoupag-k0eUc4ux9R7ZG3b4u_-neNB/view?usp=sharing)
 
 # iOS (Objective-C)
 
@@ -22,10 +22,10 @@
 
 
 ### *Android Part
-### [Unity 2019/2018/2017 - Android, 2020.04.27](https://drive.google.com/open?id=1JYd3pqcnm-mjCMdIry6fecyzI5oxR7cK)
-### [Unity 2019/2018/2017 - Android X, 2020.04.27](https://drive.google.com/open?id=1BGl8v3bShqTunCYyfONkysEbbiTeO1FO)
-### [Unity 5.6 - Android, 2020.05.19](https://drive.google.com/open?id=1mrjRUMW9gY4EB2MLMn0ffm2jT0zGbwgJ)
-### [Unity 5.6 - AndroidX, 2020.05.19](https://drive.google.com/open?id=1CwGvgpyTF8dMFwkk5blrYYpkNivJ5wHS)
+### [Unity 2019/2018/2017 - Android, 2020.06.17](https://drive.google.com/file/d/1JZBlTAnbWwT_PWDDAuxJ_nj-i6UsQoqp/view?usp=sharing)
+### [Unity 2019/2018/2017 - Android X, 2020.06.17](https://drive.google.com/file/d/1SAUAhl3AQeWAN0BQD8WCy4sjgMjhv31f/view?usp=sharing)
+<!--### [Unity 5.6 - Android, 2020.05.19](https://drive.google.com/open?id=1mrjRUMW9gY4EB2MLMn0ffm2jT0zGbwgJ)
+### [Unity 5.6 - AndroidX, 2020.05.19](https://drive.google.com/open?id=1CwGvgpyTF8dMFwkk5blrYYpkNivJ5wHS)-->
 [참고] UnityPackage builde set up - AOS
 1. 2017에서 사용 시 Android Manifest.xml에서 android:icon="@mipmap/app_icon" 을        android:icon="@drawable/app_icon"로 변경
 
