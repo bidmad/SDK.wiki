@@ -1,4 +1,4 @@
-## VungleSDK 업그레이드에 따른 BidmadSDK 변경 안내
+## VungleSDK 업데이트에 따른 BidmadSDK 변경 안내
 
 -------
 
