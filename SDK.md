@@ -11,8 +11,8 @@
 
 ###  [[ENG] IOS Start Guide](https://drive.google.com/open?id=1w5xQMHXGuScrcxMcZE1bYnWVQEu2EcWz)
 ###  [[KOR] IOS Start Guide](https://drive.google.com/open?id=1Hq4jOjruxHejq0YKJ3qK5AFp9nWatynC)
-### [SDK](https://drive.google.com/open?id=1Fp4ULtxVn5JGdC4bXqSYN_wUul7bMOaM)
-### [샘플예제 ](https://drive.google.com/open?id=1FnfjEJwpAKktPUFNa00DHBGqEq4uQktD)
+### [SDK](https://drive.google.com/file/d/15Ol9KBpl_lxLMx85ozIeCSBb2ux4ozaU/view?usp=sharing)
+### [샘플예제 ](https://drive.google.com/file/d/1sEVSW8PPTLUEFEFJWfcJsUWxx2Qy1EMT/view?usp=sharing)
 
 
 
