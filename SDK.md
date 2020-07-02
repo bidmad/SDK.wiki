@@ -34,6 +34,8 @@
 ### [Unity - iOS, 2020.07.01](https://drive.google.com/file/d/15WZ1NNVdLIrccOtz7Ps61lbZYd9o7DoV/view?usp=sharing)
 
 ### [MoPub 프레임워크 다운로드](https://drive.google.com/open?id=1qDftwZLoH4HpAIyOBlV9X0MxRB7Ueyhd)
+### [PersonalizedAdConsent 프레임워크 다운로드](https://drive.google.com/file/d/1RaDviZZak5AjqXCoS9Repw77MSZ1VU_j/view?usp=sharing)
+
 [가이드] UnityPackage builde set up - iOS
 
 1. Unity에서 xcode 프로젝트 생성을 완료하고 난 이후, 위의 MoPub프레임워크 다운로드 경로를 통해서 다운받은 MoPub.framework 파일을
