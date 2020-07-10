@@ -87,17 +87,17 @@
 
 2. build.gradle : bidmad에서 아래의 구문 제거
    ```
-        implementation 'androidx.multidex:multidex:2.0.0'
-        implementation 'androidx.browser:browser:1.0.0'
+       implementation 'androidx.multidex:multidex:2.0.0'
+       implementation 'androidx.browser:browser:1.0.0'
        
-        implementation(name: 'youappi-sdk-android-moat', ext: 'aar')
+       implementation(name: 'youappi-sdk-android-moat', ext: 'aar')
        
-       	implementation(name: 'hybid.sdk-0.6.3', ext:'aar')
-       	implementation(name: 'hybid.adapters.dfp-0.6.3', ext:'aar')
-       	implementation(name: 'hybid.adapters.mopub-0.6.3', ext:'aar')
+       implementation(name: 'hybid.sdk-0.6.3', ext:'aar')
+       implementation(name: 'hybid.adapters.dfp-0.6.3', ext:'aar')
+       implementation(name: 'hybid.adapters.mopub-0.6.3', ext:'aar')
        
-       	implementation 'com.gomfactory:adpie:1.7.7'
-       	implementation 'com.mobon.sdk:com.mobon.sdk:1.0.4.10'
+       implementation 'com.gomfactory:adpie:1.7.7'
+       implementation 'com.mobon.sdk:com.mobon.sdk:1.0.4.10'
    ```
 3. build.gradle(Top level, project)의 allprojects 태그 안에 있는 maven repo 수정
 
@@ -114,6 +114,7 @@
    ```
 
 4. 아래의 라이브러리 파일을 Project에서 제거
+
    -BidmadSDK-1.9.2-release.aar 또는 BidmadSDK-1.9.2-androidx-release.aar
    -youappi-sdk-android-moat.aar
    -hybid.sdk-0.6.3.aar
@@ -237,6 +238,7 @@
    ```
 
 4. Plugins > Android에서 아래의 라이브러리 제거
+
    -BidmadSDK-1.9.2-release.aar 또는 BidmadSDK-1.9.2-androidx-release.aar
    -youappi-sdk-android-moat.aar
    -hybid.sdk-0.6.3.aar
