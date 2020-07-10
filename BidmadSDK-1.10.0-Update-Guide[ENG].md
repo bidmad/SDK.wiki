@@ -16,7 +16,7 @@ The setting for the Dependency declared in Gradle has been changed, so please re
    *Android SDK users
 
    ```
-   		implementation 'com.android.support:multidex:1.0.3'
+       implementation 'com.android.support:multidex:1.0.3'
    
        implementation "com.android.support:recyclerview-v7:28.0.0"
        implementation 'com.google.android.gms:play-services-ads:17.2.1'
@@ -54,7 +54,7 @@ The setting for the Dependency declared in Gradle has been changed, so please re
    *AndroidX SDK users
 
    ```
-   		implementation 'androidx.multidex:multidex:2.0.0'
+       implementation 'androidx.multidex:multidex:2.0.0'
    
        implementation 'androidx.recyclerview:recyclerview:1.0.0'
        implementation 'com.google.android.gms:play-services-ads:19.0.1'
@@ -69,7 +69,7 @@ The setting for the Dependency declared in Gradle has been changed, so please re
        implementation 'com.google.ads.mediation:unity:3.3.0.0'
        implementation 'com.google.ads.mediation:inmobi:7.3.0.0'
        implementation 'com.google.ads.mediation:vungle:6.5.3.0'
-   		implementation 'com.google.ads.mediation:facebook:5.9.0.0'
+       implementation 'com.google.ads.mediation:facebook:5.9.0.0'
        implementation 'com.google.ads.mediation:ironsource:6.10.0.0'
        implementation 'com.google.ads.mediation:applovin:9.8.0.0'
        implementation 'com.google.ads.mediation:mopub:5.8.0.0'
@@ -86,24 +86,24 @@ The setting for the Dependency declared in Gradle has been changed, so please re
    
 
 2. Remove below syntax in build.gradle : bidmad
-
-       		implementation 'androidx.multidex:multidex:2.0.0'
-       		implementation 'androidx.browser:browser:1.0.0'
+   ```
+       implementation 'androidx.multidex:multidex:2.0.0'
+       implementation 'androidx.browser:browser:1.0.0'
        
-       		implementation(name: 'youappi-sdk-android-moat', ext: 'aar')
+       implementation(name: 'youappi-sdk-android-moat', ext: 'aar')
        
-       		implementation(name: 'hybid.sdk-0.6.3', ext:'aar')
-       		implementation(name: 'hybid.adapters.dfp-0.6.3', ext:'aar')
-       		implementation(name: 'hybid.adapters.mopub-0.6.3', ext:'aar')
+       implementation(name: 'hybid.sdk-0.6.3', ext:'aar')
+       implementation(name: 'hybid.adapters.dfp-0.6.3', ext:'aar')
+       implementation(name: 'hybid.adapters.mopub-0.6.3', ext:'aar')
        
-       		implementation 'com.gomfactory:adpie:1.7.7'
-       		implementation 'com.mobon.sdk:com.mobon.sdk:1.0.4.10'
-
-3. Fix maven repo of allprojects tag in build.gradle(Top level, project)
+       implementation 'com.gomfactory:adpie:1.7.7'
+       implementation 'com.mobon.sdk:com.mobon.sdk:1.0.4.10'
+   ```
+3. Fix maven repo of allprojects tag in build.gradle(Top level, project)<br>
    *Remove
-
-       		maven { url 'https://dl.bintray.com/ironsource-mobile/android-sdk' }
-
+   ```
+       maven { url 'https://dl.bintray.com/ironsource-mobile/android-sdk' }
+   ```
    *Add
 
    ```
@@ -112,11 +112,11 @@ The setting for the Dependency declared in Gradle has been changed, so please re
        maven { url "https://dl.bintray.com/adop-repo/SDK" }              
    ```
 
-4. Remove the following library file from Project
-   -BidmadSDK-1.9.2-release.aar OR BidmadSDK-1.9.2-androidx-release.aar
-   -youappi-sdk-android-moat.aar
-   -hybid.sdk-0.6.3.aar
-   -hybid.adapters.dfp-0.6.3.aar
+4. Remove the following library file from Project<br>
+   -BidmadSDK-1.9.2-release.aar OR BidmadSDK-1.9.2-androidx-release.aar<br>
+   -youappi-sdk-android-moat.aar<br>
+   -hybid.sdk-0.6.3.aar<br>
+   -hybid.adapters.dfp-0.6.3.aar<br>
    -hybid.adpaters.mopub-0.6.3.aar
 
 5. Add below syntax to dependencies tag in build.gradle : app
@@ -173,7 +173,7 @@ The setting for the Dependency declared in Gradle has been changed, so please re
    *AndroidX SDK users
 
    ```
-   		implementation 'androidx.multidex:multidex:2.0.0'
+       implementation 'androidx.multidex:multidex:2.0.0'
        implementation 'androidx.recyclerview:recyclerview:1.0.0'
    
        implementation 'com.google.android.gms:play-services-ads:19.0.1'
@@ -204,11 +204,11 @@ The setting for the Dependency declared in Gradle has been changed, so please re
 
    
 
-2. Fix maven repo of allprojects tag in mainTemplate.gradle
+2. Fix maven repo of allprojects tag in mainTemplate.gradle<br>
    *Remove
 
    ```
-   		maven { url 'https://dl.bintray.com/ironsource-mobile/android-sdk' }
+       maven { url 'https://dl.bintray.com/ironsource-mobile/android-sdk' }
    ```
 
    *Add
@@ -221,9 +221,9 @@ The setting for the Dependency declared in Gradle has been changed, so please re
 
 3. Add below syntax to dependencies tag to mainTemplate.gradle
    *Android
-
-       		implementation 'com.adop.sdk:bidmad-android:1.10.0'  
-
+   ```
+       implementation 'com.adop.sdk:bidmad-android:1.10.0'  
+   ```
    *AndroidX
 
    ```
@@ -233,10 +233,10 @@ The setting for the Dependency declared in Gradle has been changed, so please re
        implementation 'com.google.code.gson:gson:2.8.5'         
    ```
 
-4. Plugins> Remove the following library from Android
-   -BidmadSDK-1.9.2-release.aar OR BidmadSDK-1.9.2-androidx-release.aar
-   -youappi-sdk-android-moat.aar
-   -hybid.sdk-0.6.3.aar
-   -hybid.adapters.dfp-0.6.3.aar
+4. Plugins> Remove the following library from Android<br>
+   -BidmadSDK-1.9.2-release.aar OR BidmadSDK-1.9.2-androidx-release.aar<br>
+   -youappi-sdk-android-moat.aar<br>
+   -hybid.sdk-0.6.3.aar<br>
+   -hybid.adapters.dfp-0.6.3.aar<br>
    -hybid.adpaters.mopub-0.6.3.aar
 
