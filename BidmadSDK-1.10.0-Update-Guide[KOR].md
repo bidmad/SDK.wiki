@@ -240,8 +240,12 @@
 4. Plugins > Android에서 아래의 라이브러리 제거
 
    -BidmadSDK-1.9.2-release.aar 또는 BidmadSDK-1.9.2-androidx-release.aar
+
    -youappi-sdk-android-moat.aar
+
    -hybid.sdk-0.6.3.aar
+
    -hybid.adapters.dfp-0.6.3.aar
+
    -hybid.adpaters.mopub-0.6.3.aar
 
