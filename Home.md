@@ -1,5 +1,5 @@
 # Index
-1. [SDK Download](https://github.com/bidmad/SDK/wiki/SDK)(Android:1.10.1)
+1. [SDK Download](https://github.com/bidmad/SDK/wiki/SDK)
 2. Notice
    1) VungleSDK issue([KOR](https://github.com/bidmad/SDK/wiki/%5BNotice%5D-BidmadSDK-change-by-VungleSDK-update%5BKOR%5D) | [ENG](https://github.com/bidmad/SDK/wiki/%5BNotice%5D-BidmadSDK-change-by-VungleSDK-update%5BENG%5D))
    2) Update 1.8.x to 1.9.2 ([KOR](https://github.com/bidmad/SDK/wiki/1.8.x----1.9.2-Update-Guide%5BKOR%5D) | [ENG](https://github.com/bidmad/SDK/wiki/1.8.x----1.9.2-Update-Guide%5BENG%5D))
