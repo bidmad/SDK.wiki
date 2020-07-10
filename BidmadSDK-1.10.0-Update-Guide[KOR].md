@@ -99,8 +99,7 @@
        implementation 'com.gomfactory:adpie:1.7.7'
        implementation 'com.mobon.sdk:com.mobon.sdk:1.0.4.10'
    ```
-3. build.gradle(Top level, project)의 allprojects 태그 안에 있는 maven repo 수정
-
+3. build.gradle(Top level, project)의 allprojects 태그 안에 있는 maven repo 수정<br>
    *제거
    ```
        maven { url 'https://dl.bintray.com/ironsource-mobile/android-sdk' }
@@ -113,12 +112,11 @@
        maven { url "https://dl.bintray.com/adop-repo/SDK" }              
    ```
 
-4. 아래의 라이브러리 파일을 Project에서 제거
-
-   -BidmadSDK-1.9.2-release.aar 또는 BidmadSDK-1.9.2-androidx-release.aar
-   -youappi-sdk-android-moat.aar
-   -hybid.sdk-0.6.3.aar
-   -hybid.adapters.dfp-0.6.3.aar
+4. 아래의 라이브러리 파일을 Project에서 제거<br>
+   -BidmadSDK-1.9.2-release.aar 또는 BidmadSDK-1.9.2-androidx-release.aar<br>
+   -youappi-sdk-android-moat.aar<br>
+   -hybid.sdk-0.6.3.aar<br>
+   -hybid.adapters.dfp-0.6.3.aar<br>
    -hybid.adpaters.mopub-0.6.3.aar
 
 5. build.gradle : app의 dependencies에 아래의 구문 추가
@@ -206,8 +204,7 @@
 
    
 
-2. mainTemplate.gradle allprojects tag에서 아래의 구문 수정
-
+2. mainTemplate.gradle allprojects tag에서 아래의 구문 수정<br>
    *제거
 
    ```
@@ -222,8 +219,7 @@
        maven { url "https://dl.bintray.com/adop-repo/SDK" }                     
    ```
 
-3. mainTemplate.gradle dependencies tag에 추가
-
+3. mainTemplate.gradle dependencies tag에 추가<br>
    *Android
    ```
        implementation 'com.adop.sdk:bidmad-android:1.10.0'  
@@ -237,15 +233,10 @@
        implementation 'com.google.code.gson:gson:2.8.5'         
    ```
 
-4. Plugins > Android에서 아래의 라이브러리 제거
-
-   -BidmadSDK-1.9.2-release.aar 또는 BidmadSDK-1.9.2-androidx-release.aar
-
-   -youappi-sdk-android-moat.aar
-
-   -hybid.sdk-0.6.3.aar
-
-   -hybid.adapters.dfp-0.6.3.aar
-
-   -hybid.adpaters.mopub-0.6.3.aar
+4. Plugins > Android에서 아래의 라이브러리 제거<br>
+   -BidmadSDK-1.9.2-release.aar 또는 BidmadSDK-1.9.2-androidx-release.aar<br>
+   -youappi-sdk-android-moat.aar<br>
+   -hybid.sdk-0.6.3.aar<br>
+   -hybid.adapters.dfp-0.6.3.aar<br>
+   -hybid.adpaters.mopub-0.6.3.aar<br>
 
