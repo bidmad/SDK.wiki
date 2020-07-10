@@ -16,7 +16,7 @@
    *Android 버전 SDK 사용자
 
    ```
-   		implementation 'com.android.support:multidex:1.0.3'
+       implementation 'com.android.support:multidex:1.0.3'
    
        implementation "com.android.support:recyclerview-v7:28.0.0"
        implementation 'com.google.android.gms:play-services-ads:17.2.1'
@@ -54,7 +54,7 @@
    *AndroidX 버전 SDK 사용자
 
    ```
-   		implementation 'androidx.multidex:multidex:2.0.0'
+       implementation 'androidx.multidex:multidex:2.0.0'
    
        implementation 'androidx.recyclerview:recyclerview:1.0.0'
        implementation 'com.google.android.gms:play-services-ads:19.0.1'
@@ -69,7 +69,7 @@
        implementation 'com.google.ads.mediation:unity:3.3.0.0'
        implementation 'com.google.ads.mediation:inmobi:7.3.0.0'
        implementation 'com.google.ads.mediation:vungle:6.5.3.0'
-   		implementation 'com.google.ads.mediation:facebook:5.9.0.0'
+       implementation 'com.google.ads.mediation:facebook:5.9.0.0'
        implementation 'com.google.ads.mediation:ironsource:6.10.0.0'
        implementation 'com.google.ads.mediation:applovin:9.8.0.0'
        implementation 'com.google.ads.mediation:mopub:5.8.0.0'
