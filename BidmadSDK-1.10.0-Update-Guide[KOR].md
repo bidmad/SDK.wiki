@@ -86,7 +86,7 @@
    
 
 2. build.gradle : bidmad에서 아래의 구문 제거
-```
+   ```
         implementation 'androidx.multidex:multidex:2.0.0'
         implementation 'androidx.browser:browser:1.0.0'
        
@@ -98,11 +98,11 @@
        
        	implementation 'com.gomfactory:adpie:1.7.7'
        	implementation 'com.mobon.sdk:com.mobon.sdk:1.0.4.10'
-```
+   ```
 3. build.gradle(Top level, project)의 allprojects 태그 안에 있는 maven repo 수정
    *제거
 
-       		maven { url 'https://dl.bintray.com/ironsource-mobile/android-sdk' }
+       maven { url 'https://dl.bintray.com/ironsource-mobile/android-sdk' }
 
    *추가
 
@@ -173,7 +173,7 @@
    *AndroidX 버전 SDK 사용자
 
    ```
-   		implementation 'androidx.multidex:multidex:2.0.0'
+       implementation 'androidx.multidex:multidex:2.0.0'
        implementation 'androidx.recyclerview:recyclerview:1.0.0'
    
        implementation 'com.google.android.gms:play-services-ads:19.0.1'
@@ -205,10 +205,11 @@
    
 
 2. mainTemplate.gradle allprojects tag에서 아래의 구문 수정
+
    *제거
 
    ```
-   		maven { url 'https://dl.bintray.com/ironsource-mobile/android-sdk' }
+       maven { url 'https://dl.bintray.com/ironsource-mobile/android-sdk' }
    ```
 
    *추가
@@ -220,9 +221,10 @@
    ```
 
 3. mainTemplate.gradle dependencies tag에 추가
+
    *Android
 
-       		implementation 'com.adop.sdk:bidmad-android:1.10.0'  
+       implementation 'com.adop.sdk:bidmad-android:1.10.0'  
 
    *AndroidX
 
