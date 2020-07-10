@@ -90,7 +90,7 @@
         implementation 'androidx.multidex:multidex:2.0.0'
         implementation 'androidx.browser:browser:1.0.0'
        
-       	implementation(name: 'youappi-sdk-android-moat', ext: 'aar')
+        implementation(name: 'youappi-sdk-android-moat', ext: 'aar')
        
        	implementation(name: 'hybid.sdk-0.6.3', ext:'aar')
        	implementation(name: 'hybid.adapters.dfp-0.6.3', ext:'aar')
@@ -100,10 +100,11 @@
        	implementation 'com.mobon.sdk:com.mobon.sdk:1.0.4.10'
    ```
 3. build.gradle(Top level, project)의 allprojects 태그 안에 있는 maven repo 수정
+
    *제거
-
+   ```
        maven { url 'https://dl.bintray.com/ironsource-mobile/android-sdk' }
-
+   ```
    *추가
 
    ```
@@ -223,9 +224,9 @@
 3. mainTemplate.gradle dependencies tag에 추가
 
    *Android
-
+   ```
        implementation 'com.adop.sdk:bidmad-android:1.10.0'  
-
+   ```
    *AndroidX
 
    ```
