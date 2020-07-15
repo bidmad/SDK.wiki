@@ -1,4 +1,4 @@
-# Android( Updated 2020.07.10 / newset Version 1.10.1 )
+# Android( Updated 2020.07.15 / newset Version 1.10.2 )
 
 ###  [[ENG] Android Setting Guide](https://docs.google.com/document/d/1s-UWpMr01SMYkzm64ouiUVWG5J0PBvygnl_w3ULGGx0/edit?usp=sharing)
 ###  [[ENG] Android Document](https://docs.google.com/document/d/1GZLw1Tr6NSuIrK98UioDFtDyVhIdlgk7KTfMaWZz1D8/edit?usp=sharing)
@@ -21,14 +21,14 @@
 ### [[ENG] Unity Sample Code](https://docs.google.com/document/d/1oq5kBsMpBx1t145SU_Pdx21pbu2mSQJqiRjT0SeOPKo/edit?usp=sharing)
 
 
-### *Android Part(newset Version 1.10.1)
-### [Unity 2019/2018/2017 - Android, 2020.07.10](https://drive.google.com/file/d/1JZBlTAnbWwT_PWDDAuxJ_nj-i6UsQoqp/view?usp=sharing)
-### [Unity 2019/2018/2017 - Android X, 2020.07.10](https://drive.google.com/file/d/1SAUAhl3AQeWAN0BQD8WCy4sjgMjhv31f/view?usp=sharing)
+### *Android Part(newset Version 1.10.2)
+### [Unity 2019/2018/2017 - Android, 2020.07.15](https://drive.google.com/file/d/1JZBlTAnbWwT_PWDDAuxJ_nj-i6UsQoqp/view?usp=sharing)
+### [Unity 2019/2018/2017 - Android X, 2020.07.15](https://drive.google.com/file/d/1SAUAhl3AQeWAN0BQD8WCy4sjgMjhv31f/view?usp=sharing)
 <!--### [Unity 5.6 - Android, 2020.05.19](https://drive.google.com/open?id=1mrjRUMW9gY4EB2MLMn0ffm2jT0zGbwgJ)
 ### [Unity 5.6 - AndroidX, 2020.05.19](https://drive.google.com/open?id=1CwGvgpyTF8dMFwkk5blrYYpkNivJ5wHS)-->
 [참고] UnityPackage builde set up - AOS
-1. 2017에서 사용 시 Android Manifest.xml에서 android:icon="@mipmap/app_icon" 을        android:icon="@drawable/app_icon"로 변경
-
+1. 2017에서 사용 시 Android Manifest.xml에서 android:icon="@mipmap/app_icon"을 android:icon="@drawable/app_icon"로 변경
+2. 2019.04 버전부터 Gradle 파일일 다르게 동작하므로 mainTemplate.gradle [이 gradle 파일](https://drive.google.com/file/d/1M6FfHeDCcpW_1Euas8FylpgrrzDdeHcm/view?usp=sharing)을 적용
 ### *iOS Part
 ### [Unity - iOS, 2020.05.19](https://drive.google.com/open?id=1o9jQGGiOQkMK3SZapks9b3qxPcLbbFRr)
 ### [Unity - iOS, 2020.07.01](https://drive.google.com/file/d/15WZ1NNVdLIrccOtz7Ps61lbZYd9o7DoV/view?usp=sharing)
