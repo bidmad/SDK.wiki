@@ -12,7 +12,7 @@
 ###  [[ENG] IOS Start Guide](https://drive.google.com/open?id=1w5xQMHXGuScrcxMcZE1bYnWVQEu2EcWz)
 ###  [[KOR] IOS Start Guide](https://drive.google.com/open?id=1Hq4jOjruxHejq0YKJ3qK5AFp9nWatynC)
 ### [SDK](https://drive.google.com/file/d/1mHypsky3AiUsWbPDhsNkfnxjV7XU-Ttx/view?usp=sharing)
-### [샘플예제 ](https://drive.google.com/file/d/1lSQwQ3_XxiRmwEE2ViVWWd0XtPVD6S3y/view?usp=sharing)
+### [샘플예제 ](https://drive.google.com/file/d/1NmB6yVOQBE8PtDfWUaq9yH22VQpPJck8/view?usp=sharing)
 
 
 
