@@ -29,9 +29,10 @@
 [참고] UnityPackage builde set up - AOS
 1. 2017버전에서는 AndroidManifest.xml에서 android:icon="@mipmap/app_icon"을 android:icon="@drawable/app_icon"로 변경
 2. 2019.04 버전부터 Gradle 파일일 다르게 동작하므로 mainTemplate.gradle [이 gradle 파일](https://drive.google.com/file/d/1M6FfHeDCcpW_1Euas8FylpgrrzDdeHcm/view?usp=sharing)을 적용
-### *iOS Part
+### *iOS Part ( 2020.07.27 newestset Version 1.7.4)
 ### [Unity - iOS, 2020.05.19](https://drive.google.com/open?id=1o9jQGGiOQkMK3SZapks9b3qxPcLbbFRr)
 ### [Unity - iOS, 2020.07.01](https://drive.google.com/file/d/15WZ1NNVdLIrccOtz7Ps61lbZYd9o7DoV/view?usp=sharing)
+### [Unity - iOS, 2020.07.27](https://drive.google.com/file/d/1NBU1g7OAkNzbcFdWv3qQCbboeQAIFV_v/view?usp=sharing)
 
 ### [MoPub 프레임워크 다운로드](https://drive.google.com/open?id=1qDftwZLoH4HpAIyOBlV9X0MxRB7Ueyhd)
 ### [PersonalizedAdConsent 프레임워크 다운로드](https://drive.google.com/file/d/1RaDviZZak5AjqXCoS9Repw77MSZ1VU_j/view?usp=sharing)
