@@ -1,4 +1,4 @@
-# Android( Updated 2020.07.15 / newset Version 1.10.2 )
+# Android( Updated 2020.07.27 / newset Version 1.10.3 )
 
 ###  [[ENG] Android Setting Guide](https://docs.google.com/document/d/1s-UWpMr01SMYkzm64ouiUVWG5J0PBvygnl_w3ULGGx0/edit?usp=sharing)
 ###  [[ENG] Android Document](https://docs.google.com/document/d/1GZLw1Tr6NSuIrK98UioDFtDyVhIdlgk7KTfMaWZz1D8/edit?usp=sharing)
