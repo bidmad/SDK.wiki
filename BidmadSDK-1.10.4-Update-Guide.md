@@ -1,11 +1,9 @@
-## (Android) BidmadSDK 1.10.0 업데이트 가이드
+## (Android) BidmadSDK 1.10.4 업데이트 가이드
 
 -------
 
-1.10.0 버전부터 BidmadSDK가 Maven Repository를 통해 배포됩니다.
-
-이에 따라 Gradle에 선언된 Dependency에 대한 설정이 변경되었으므로 [샘플](https://github.com/bidmad/SDK/wiki/SDK)을 참고하시거나 가이드에 따라 변경 부탁 드립니다.
-*가이드는 이전 버전(1.9.2)를 기준으로 작성되었습니다. 혹 가이드 내용과 다른 부분이 있다면 문의 부탁 드립니다.
+1.10.4 버전에서 ironsource Network를 지원하게 됨에 따라 gradle 설정 부분에 변경이 발생하였습니다.
+1.10.4 버전으로 업데이트 하시는 고객님들께서는 아래의 절차에 따라 gradle 설정을 변경 부탁 드립니다.
 
 --------
 
