@@ -9,8 +9,8 @@
 
 # iOS (Objective-C) ( Updated 2020.09.07 / Version 1.7.5)
 
-###  [[ENG] IOS Start Guide](https://drive.google.com/open?id=1w5xQMHXGuScrcxMcZE1bYnWVQEu2EcWz)
-###  [[KOR] IOS Start Guide](https://drive.google.com/open?id=1Hq4jOjruxHejq0YKJ3qK5AFp9nWatynC)
+###  [[ENG] IOS Start Guide](https://drive.google.com/file/d/1_611g5-0Wo2VSx9Ehcnx2r0lCCddOEmA/view?usp=sharing)
+###  [[KOR] IOS Start Guide](https://drive.google.com/file/d/11jJrTrmL2fpFqIhu3nwoxZd43i4hfSHT/view?usp=sharing)
 ### [SDK](https://drive.google.com/file/d/1DfAaHt0N9kb84pzZCzKDvYC-fdRiqAKA/view?usp=sharing)
 ### [샘플예제 ](https://drive.google.com/file/d/1n834wI0n3E8kZNHSVLC9b23Bj6Fc_bqc/view?usp=sharing)
 
