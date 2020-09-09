@@ -47,21 +47,22 @@
 
 3. BuildSettings > Bitcode = NO 설정할 것.
 4. BuildSettings > other link flags 에 -ObjC 추가할 것.
-5. General에서  BidmadSDK.framework, MoPub.framework가 반드시, embedded & sign 으로 되어있는지 확인요.
-6. Google Admob 계정을 통해서 해당하는 앱의  ApplicationIdentifier 값 정보를 확인한 후, info.plist에 아래와 같이 추가해준다.
+5. BuildSettings > Allow Non-Modular Includes In Framework Modules > YES로 세팅합니다.
+6. General에서  BidmadSDK.framework, MoPub.framework가 반드시, embedded & sign 으로 되어있는지 확인요.
+7. Google Admob 계정을 통해서 해당하는 앱의  ApplicationIdentifier 값 정보를 확인한 후, info.plist에 아래와 같이 추가해준다.
    
 ` <key>GADApplicationIdentifier</key>`
  `<string>ca-app-pub-3940256099942544~1458002511</string>`
 
-7. Reward 광고 사용시, AppLovin 계정을 통해서 API KEY 값을 확인 후, 아래와 같이 info.plist에 추가해준다.
+8. Reward 광고 사용시, AppLovin 계정을 통해서 API KEY 값을 확인 후, 아래와 같이 info.plist에 추가해준다.
 
   `<key>AppLovinSdkKey</key>`
 `<string>XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK</string> `
 
-8. Frameworks and Libraries  > libxml2.tbd 파일을 추가해준다.
-9. FBAudienceNetwork.framework 파일이 혹시 Plugin>iOS>Bidmad 폴더안에 있을 경우, 반드시 삭제한다.
+9. Frameworks and Libraries  > libxml2.tbd 파일을 추가해준다.
+10. FBAudienceNetwork.framework 파일이 혹시 Plugin>iOS>Bidmad 폴더안에 있을 경우, 반드시 삭제한다.
 
-10. 테스트 코드로 광고 테스트하기 
+11. 테스트 코드로 광고 테스트하기 
 
 예제):
 [banner setTestDevice:@"b763d82d5e9bed4d0d235b490e6b81e6"];
@@ -87,19 +88,21 @@ setTestDevice를 부르지 않고, AdMob 실 광고를 호출할 경우 계정�
 
 4. Add -ObjC to BuildSettings> other link flags.
 
-5. In General, check if BidmadSDK.framework and MoPub.framework are embedded & sign.
+5. BuildSettings > Allow Non-Modular Includes In Framework Modules > Set 'YES' 
 
-6. Check the ApplicationIdentifier value information of the corresponding app through the Google Admob account, and add it to info.plist as shown below.
+6. In General, check if BidmadSDK.framework and MoPub.framework are embedded & sign.
+
+7. Check the ApplicationIdentifier value information of the corresponding app through the Google Admob account, and add it to info.plist as shown below.
 
 <key> GADApplicationIdentifier </ key> <string> ca-app-pub-3940256099942544 ~ 1458002511 </ string>
 
-7. When using Reward Ad, check the API KEY value through AppLovin account and add it to info.plist as below.
+8. When using Reward Ad, check the API KEY value through AppLovin account and add it to info.plist as below.
 <key> AppLovinSdkKey </ key> <string> XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK </ string>
 
-8. Frameworks and Libraries> Add libxml2.tbd file.
-9. If the FBAudienceNetwork.framework file is in the Plugin> iOS> Bidmad folder, be sure to delete it.
+9. Frameworks and Libraries> Add libxml2.tbd file.
+10. If the FBAudienceNetwork.framework file is in the Plugin> iOS> Bidmad folder, be sure to delete it.
 
-10. Test your ad with test code
+11. Test your ad with test code
 
 Example): [banner setTestDevice: @ "b763d82d5e9bed4d0d235b490e6b81e6"];
 
