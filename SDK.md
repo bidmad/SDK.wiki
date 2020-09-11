@@ -38,6 +38,8 @@
 ### [Unity - iOS, 2020.07.27](https://drive.google.com/file/d/1NBU1g7OAkNzbcFdWv3qQCbboeQAIFV_v/view?usp=sharing)
 ### [Unity - iOS, 2020.09.07](https://drive.google.com/file/d/1jMv_sTQ0BpcVQzs7Ln7ONYGhy5pr29rs/view?usp=sharing)
 
+
+※ 아래 버전은 Xcode12.0 Beta 및 iOS14.0 Beta 버전에서 테스트한 것이므로, 정식 릴리즈가 있을 시 정식 SDK 및 가이드를 다시 따로 배포할 수 있으니 이점 유의 하시기 바랍니다.
 ### [For iOS 14.0 Beta] [Unity - iOS, 2020.09.11](https://drive.google.com/file/d/1xt1Qsf46TA6bH1RQ7Yoq45LpnZ9SnfOj/view?usp=sharing)
 
 ### [MoPub 프레임워크 다운로드](https://drive.google.com/open?id=1qDftwZLoH4HpAIyOBlV9X0MxRB7Ueyhd)
