@@ -35,6 +35,8 @@
 ### [Unity - iOS, 2020.07.27](https://drive.google.com/file/d/1NBU1g7OAkNzbcFdWv3qQCbboeQAIFV_v/view?usp=sharing)
 ### [Unity - iOS, 2020.09.07](https://drive.google.com/file/d/1jMv_sTQ0BpcVQzs7Ln7ONYGhy5pr29rs/view?usp=sharing)
 
+### [For iOS 14.0 Beta] [Unity - iOS, 2020.09.11](https://drive.google.com/file/d/1xt1Qsf46TA6bH1RQ7Yoq45LpnZ9SnfOj/view?usp=sharing)
+
 ### [MoPub 프레임워크 다운로드](https://drive.google.com/open?id=1qDftwZLoH4HpAIyOBlV9X0MxRB7Ueyhd)
 ### [PersonalizedAdConsent 프레임워크 다운로드](https://drive.google.com/file/d/1RaDviZZak5AjqXCoS9Repw77MSZ1VU_j/view?usp=sharing)
 
