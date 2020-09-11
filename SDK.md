@@ -73,9 +73,10 @@
 
 12. iOS 14.0 배포시, plist 파일에 아래 내용 추가할 것
 
-<key>NSUserTrackingUsageDescription</key>
- <string>This identifier will be used to deliver personalized ads to you.</string>
+   <key>NSUserTrackingUsageDescription</key>
+   <string>This identifier will be used to deliver personalized ads to you.</string>
  
+
     <key>SKAdNetworkItems</key>
       <array>
         <dict>
