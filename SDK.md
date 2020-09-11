@@ -134,6 +134,29 @@ setTestDevice를 부르지 않고, AdMob 실 광고를 호출할 경우 계정�
 
 11. Test your ad with test code
 
+12. iOS 14.0 later, Please add contents below in plist file
+
+  `<key>NSUserTrackingUsageDescription</key>`
+   `<string>This identifier will be used to deliver personalized ads to you.</string> `
+
+    <key>SKAdNetworkItems</key>
+      <array>
+        <dict>
+            <!-- AdMob -->
+          <key>SKAdNetworkIdentifier</key>
+          <string>cstr6suwn9.skadnetwork</string>
+          <!-- IronSource -->
+          <key>SKAdNetworkIdentifier</key>
+          <string>SU67R6K2V3.skadnetwork</string>
+          <!-- AdColony -->
+          <key>SKAdNetworkIdentifier</key>
+          <string>4PFYVQ9L8R.skadnetwork</string>
+          <!-- UnityAds -->
+          <key>SKAdNetworkIdentifier</key>
+          <string>4DZT52R2T5.skadnetwork</string>
+        </dict>
+      </array>
+
 Example): [banner setTestDevice: @ "b763d82d5e9bed4d0d235b490e6b81e6"];
 
 [interstitial setTestDevice: @ "b763d82d5e9bed4d0d235b490e6b81e6"];
