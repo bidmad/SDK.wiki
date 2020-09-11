@@ -71,6 +71,29 @@
 
 11. 테스트 코드로 광고 테스트하기 
 
+12. iOS 14.0 배포시, plist 파일에 아래 내용 추가할 것
+
+<key>NSUserTrackingUsageDescription</key>
+ <string>This identifier will be used to deliver personalized ads to you.</string>
+ 
+    <key>SKAdNetworkItems</key>
+      <array>
+        <dict>
+            <!-- AdMob -->
+          <key>SKAdNetworkIdentifier</key>
+          <string>cstr6suwn9.skadnetwork</string>
+          <!-- IronSource -->
+          <key>SKAdNetworkIdentifier</key>
+          <string>SU67R6K2V3.skadnetwork</string>
+          <!-- AdColony -->
+          <key>SKAdNetworkIdentifier</key>
+          <string>4PFYVQ9L8R.skadnetwork</string>
+          <!-- UnityAds -->
+          <key>SKAdNetworkIdentifier</key>
+          <string>4DZT52R2T5.skadnetwork</string>
+        </dict>
+      </array>
+
 예제):
 [banner setTestDevice:@"b763d82d5e9bed4d0d235b490e6b81e6"];
 
