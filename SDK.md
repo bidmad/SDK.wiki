@@ -15,6 +15,9 @@
 ### [샘플예제 ](https://drive.google.com/file/d/1n834wI0n3E8kZNHSVLC9b23Bj6Fc_bqc/view?usp=sharing)
 
 
+※ 아래 버전은 Xcode12.0 Beta 및 iOS14.0 Beta 버전에서 테스트한 것이므로, 정식 릴리즈가 있을 시 정식 SDK 및 가이드를 다시 따로 배포할 수 있으니
+이점 유의 하시기 바랍니다.
+### [SDK For iOS14.0 Beta](https://drive.google.com/file/d/1N5UFHTwQNzrhOcoi7rpmDgPOGIiuFzRf/view?usp=sharing)
 
 # Unity
 ### [[ENG] Unity Start Guide](https://drive.google.com/open?id=1qL1mU8XXa_2epTyQ93oqY3EBLuw_Dr5bvDoQ5FgXMNA)
