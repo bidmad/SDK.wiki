@@ -7,11 +7,11 @@
 ### [Android SDK&Sample](https://drive.google.com/file/d/1JJS1XWUjv93sEG0_D5TeNmI3QRXHfW4d/view?usp=sharing)
 ### [AndroidX SDK&Sample](https://drive.google.com/file/d/1zjEQd8oIepy0oU9HcEBuvozbumdYCX8z/view?usp=sharing)
 
-# iOS (Objective-C) ( Updated 2020.09.07 / Version 1.7.5)
+# iOS (Objective-C) ( Updated 2020.09.15 / Version 1.7.6)
 
 ###  [[ENG] IOS Start Guide](https://drive.google.com/file/d/1_611g5-0Wo2VSx9Ehcnx2r0lCCddOEmA/view?usp=sharing)
 ###  [[KOR] IOS Start Guide](https://drive.google.com/file/d/11jJrTrmL2fpFqIhu3nwoxZd43i4hfSHT/view?usp=sharing)
-### [SDK](https://drive.google.com/file/d/1DfAaHt0N9kb84pzZCzKDvYC-fdRiqAKA/view?usp=sharing)
+### [SDK](https://drive.google.com/file/d/1sljTywZrbsWHK9P4prBJpiYCQhbxCP6t/view?usp=sharing)
 ### [샘플예제 ](https://drive.google.com/file/d/1n834wI0n3E8kZNHSVLC9b23Bj6Fc_bqc/view?usp=sharing)
 
 
