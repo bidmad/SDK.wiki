@@ -12,7 +12,7 @@
 ###  [[ENG] IOS Start Guide](https://drive.google.com/file/d/1_611g5-0Wo2VSx9Ehcnx2r0lCCddOEmA/view?usp=sharing)
 ###  [[KOR] IOS Start Guide](https://drive.google.com/file/d/11jJrTrmL2fpFqIhu3nwoxZd43i4hfSHT/view?usp=sharing)
 ### [SDK](https://drive.google.com/file/d/1sljTywZrbsWHK9P4prBJpiYCQhbxCP6t/view?usp=sharing)
-### [샘플예제 ](https://drive.google.com/file/d/1n834wI0n3E8kZNHSVLC9b23Bj6Fc_bqc/view?usp=sharing)
+### [샘플예제 ](https://drive.google.com/file/d/1lSKcEMiw7tbiQehGXDnsyTSNgYdKAlf8/view?usp=sharing)
 
 
 ※ 아래 버전은 Xcode12.0 Beta 및 iOS14.0 Beta 버전에서 테스트한 것이므로, 정식 릴리즈가 있을 시 정식 SDK 및 가이드를 다시 따로 배포할 수 있으니
