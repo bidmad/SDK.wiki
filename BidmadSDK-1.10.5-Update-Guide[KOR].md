@@ -2,7 +2,7 @@
 
 -------
 
-1.10.5 버전에서 Adfit Network를 지원하게 됨에 따라 gradle 설정 부분에 변경이 발생하였습니다.
+1.10.5 버전에서 Adfit Network를 지원하게 됨에 따라 gradle 설정 부분에 변경이 발생하였습니다.<br>
 1.10.5 버전으로 업데이트 하시는 고객님들께서는 아래의 절차에 따라 gradle 설정을 변경 부탁 드립니다.
 
 --------
@@ -56,12 +56,11 @@
    2) Android Studio를 이용하여 Gradle 5.4.1 버전을 다운로드
       -Android Studio 설치 후 빈 프로젝트를 생성, gradle-wrapper.properties파일을 이용하여 Gradle 5.4.1 다운로드
    3) Android Studio에 셋팅된 Gradle 경로로 진입하여 gradle 5.4.1 lib 폴더를 복사
-   4) 사용하고 있는 Unity 버전 폴더 내 Gradle lib와 교체
-
+   4) 사용하고 있는 Unity 버전 폴더 내 Gradle lib와 교체<br><br>
 *Android Studio gradle 경로<br>
-   $GradleUserHome/wrapper/dists/gradle-5.4.1-all/3221gyojl5jsh0helicew7rwx/gradle-5.4.1/lib
+   &nbsp;&nbsp;$GradleUserHome/wrapper/dists/gradle-5.4.1-all/3221gyojl5jsh0helicew7rwx/gradle-5.4.1/lib<br>
 *Unity gradle lib 경로<br>
-   Unity\Hub\Editor\버전\PlaybackEngines\AndroidPlayer\Tools\gradle\lib
+   &nbsp;&nbsp;Unity\Hub\Editor\버전\PlaybackEngines\AndroidPlayer\Tools\gradle\lib
 
 4. Gradle 파일 내 bidmadSDK version을 1.10.5로 변경
 *2019.04 버전-launcherTemplate.gradle, 2019.04 이전 버전-mainTemplate.gradle
