@@ -2,7 +2,7 @@
 
 -------
 
-As ironsource Network was supported in version 1.10.4, there was a change in the gradle configuration.
+As ironsource Network was supported in version 1.10.4, there was a change in the gradle configuration.<br>
 If you are updating to version 1.10.4, please follow the procedure below to change the gradle setting.
 
 --------
