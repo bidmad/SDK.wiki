@@ -28,7 +28,7 @@
 
 ### **_Unity Project_**
 
-1. Gradle 파일 내 allprojects 태그 안에 있는 maven repo 추가
+1. Gradle 파일 내 allprojects 태그 안에 있는 maven repo 추가<br>
 *2019.04 버전-baseProjectTemplate.gradle, 2019.04 이전 버전-mainTemplate.gradle
    ```
    allprojects {
@@ -39,7 +39,7 @@
        }
    }
    ```
-2. Gradle 파일 내 bidmadSDK version을 1.10.4로 변경
+2. Gradle 파일 내 bidmadSDK version을 1.10.4로 변경<br>
 *2019.04 버전-launcherTemplate.gradle, 2019.04 이전 버전-mainTemplate.gradle
    ```
       implementation 'com.adop.sdk:bidmad-android:1.10.4' // android버전 사용자
