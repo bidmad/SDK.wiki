@@ -1,4 +1,4 @@
-# Android( Updated 2020.08.31 / newset Version 1.10.4 )
+# Android( Updated 2020.10.16 / newset Version 1.10.5 )
 
 ###  [[ENG] Android Setting Guide](https://docs.google.com/document/d/1s-UWpMr01SMYkzm64ouiUVWG5J0PBvygnl_w3ULGGx0/edit?usp=sharing)
 ###  [[ENG] Android Document](https://docs.google.com/document/d/1GZLw1Tr6NSuIrK98UioDFtDyVhIdlgk7KTfMaWZz1D8/edit?usp=sharing)
@@ -20,9 +20,9 @@
 ### [[ENG] Unity Sample Code](https://docs.google.com/document/d/1oq5kBsMpBx1t145SU_Pdx21pbu2mSQJqiRjT0SeOPKo/edit?usp=sharing)
 
 
-### *Android Part(newset Version 1.10.3)
-### [Unity 2019/2018/2017 - Android, 2020.07.30](https://drive.google.com/file/d/1JZBlTAnbWwT_PWDDAuxJ_nj-i6UsQoqp/view?usp=sharing)
-### [Unity 2019/2018/2017 - Android X, 2020.07.30](https://drive.google.com/file/d/1SAUAhl3AQeWAN0BQD8WCy4sjgMjhv31f/view?usp=sharing)
+### *Android Part(newset Version 1.10.5)
+### [Unity 2019/2018/2017 - Android, 2020.10.16](https://drive.google.com/file/d/1JZBlTAnbWwT_PWDDAuxJ_nj-i6UsQoqp/view?usp=sharing)
+### [Unity 2019/2018/2017 - Android X, 2020.10.16](https://drive.google.com/file/d/1SAUAhl3AQeWAN0BQD8WCy4sjgMjhv31f/view?usp=sharing)
 <!--### [Unity 5.6 - Android, 2020.05.19](https://drive.google.com/open?id=1mrjRUMW9gY4EB2MLMn0ffm2jT0zGbwgJ)
 ### [Unity 5.6 - AndroidX, 2020.05.19](https://drive.google.com/open?id=1CwGvgpyTF8dMFwkk5blrYYpkNivJ5wHS)-->
 [참고] UnityPackage builde set up - AOS
