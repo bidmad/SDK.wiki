@@ -18,7 +18,7 @@
        }
    }
    ```
-2. build.gradle(Top level, project)의 dependencies 태그 안에 있는 gradle plugin의 버전이 3.5.4보다 낮은 경우 업데이트
+2. build.gradle(Top level, project)의 dependencies 태그 안에 있는 gradle plugin의 버전이 3.5.4보다 낮은 경우 업데이트<br>
 *Android 버전 사용자의 경우 업데이트가 필요하지 않습니다.
    ```
       classpath 'com.android.tools.build:gradle:3.5.4'
@@ -32,7 +32,7 @@
 
 ### **_Unity Project_**
 
-1. Gradle 파일 내 allprojects 태그 안에 있는 maven repo 추가
+1. Gradle 파일 내 allprojects 태그 안에 있는 maven repo 추가<br>
 *2019.04 버전-baseProjectTemplate.gradle, 2019.04 이전 버전-mainTemplate.gradle
    ```
    allprojects {
@@ -42,16 +42,16 @@
        }
    }
    ```
-2. Gradle 파일 내 buildscript > dependencies 태그에 선언된 gradle plugin의 버전이 3.5.4보다 낮은 경우 업데이트
-*Android 버전 사용자의 경우 업데이트가 필요하지 않습니다.
+2. Gradle 파일 내 buildscript > dependencies 태그에 선언된 gradle plugin의 버전이 3.5.4보다 낮은 경우 업데이트<br>
+*Android 버전 사용자의 경우 업데이트가 필요하지 않습니다.<br>
 *2019.04 버전-launcherTemplate.gradle, 2019.04 이전 버전-mainTemplate.gradle
    ```
       dependencies {
            classpath 'com.android.tools.build:gradle:3.5.4'
-	}
+      }
    ```
-3. Unity gradle 버전이 5.4.1보다 낮은 경우 gradle lib 교체
-*Android 버전 사용자의 경우 버전을 변경할 필요가 없습니다.
+3. Unity gradle 버전이 5.4.1보다 낮은 경우 gradle lib 교체<br>
+*Android 버전 사용자의 경우 버전을 변경할 필요가 없습니다.<br>
    1) Unity gradle lib 경로에서 gradle-core-x.x.x 버전 확인
    2) Android Studio를 이용하여 Gradle 5.4.1 버전을 다운로드
       -Android Studio 설치 후 빈 프로젝트를 생성, gradle-wrapper.properties파일을 이용하여 Gradle 5.4.1 다운로드
