@@ -7,7 +7,7 @@
 ### [Android SDK&Sample](https://drive.google.com/file/d/1JJS1XWUjv93sEG0_D5TeNmI3QRXHfW4d/view?usp=sharing)
 ### [AndroidX SDK&Sample](https://drive.google.com/file/d/1zjEQd8oIepy0oU9HcEBuvozbumdYCX8z/view?usp=sharing)
 
-# iOS (Objective-C) ( Updated 2020.09.22 / Version 1.7.7)
+# iOS (Objective-C) ( Updated 2020.10.19 / Version V 2.0.0)
 
 ###  [[ENG] IOS Start Guide](https://drive.google.com/file/d/1_611g5-0Wo2VSx9Ehcnx2r0lCCddOEmA/view?usp=sharing)
 ###  [[KOR] IOS Start Guide](https://drive.google.com/file/d/11jJrTrmL2fpFqIhu3nwoxZd43i4hfSHT/view?usp=sharing)
