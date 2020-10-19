@@ -58,9 +58,9 @@
    3) Android Studio에 셋팅된 Gradle 경로로 진입하여 gradle 5.4.1 lib 폴더를 복사
    4) 사용하고 있는 Unity 버전 폴더 내 Gradle lib와 교체
 
-*Android Studio gradle 경로
+*Android Studio gradle 경로<br>
    $GradleUserHome/wrapper/dists/gradle-5.4.1-all/3221gyojl5jsh0helicew7rwx/gradle-5.4.1/lib
-*Unity gradle lib 경로
+*Unity gradle lib 경로<br>
    Unity\Hub\Editor\버전\PlaybackEngines\AndroidPlayer\Tools\gradle\lib
 
 4. Gradle 파일 내 bidmadSDK version을 1.10.5로 변경
