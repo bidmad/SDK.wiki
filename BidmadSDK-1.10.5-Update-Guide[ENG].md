@@ -50,7 +50,7 @@ If you are updating to version 1.10.5, please follow the procedure below to chan
    ```
       dependencies {
            classpath 'com.android.tools.build:gradle:3.5.4'
-	}
+      }
    ```
 3. Replace gradle lib if Unity gradle version is lower than 5.4.1<br>
 *For Android version users, no update is required.<br>
@@ -70,5 +70,4 @@ If you are updating to version 1.10.5, please follow the procedure below to chan
    ```
       implementation 'com.adop.sdk:bidmad-android:1.10.5' // android Version User
       implementation 'com.adop.sdk:bidmad-androidx:1.10.5'// androidX Version User
-
    ```
