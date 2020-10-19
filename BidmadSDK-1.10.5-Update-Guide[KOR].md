@@ -55,7 +55,6 @@
    1) Unity gradle lib 경로에서 gradle-core-x.x.x 버전 확인
    2) Android Studio를 이용하여 Gradle 5.4.1 버전을 다운로드
       -Android Studio 설치 후 빈 프로젝트를 생성, gradle-wrapper.properties파일을 이용하여 Gradle 5.4.1 다운로드
-
    3) Android Studio에 셋팅된 Gradle 경로로 진입하여 gradle 5.4.1 lib 폴더를 복사
    4) 사용하고 있는 Unity 버전 폴더 내 Gradle lib와 교체
 
