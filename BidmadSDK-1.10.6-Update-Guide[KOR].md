@@ -9,15 +9,17 @@
 
 ### **_Android Studio Project_**
 
-1. Cauly aar 교체
+1. CaulySDK 업데이트(CaulySDK.aar은 [샘플에서 다운로드](https://drive.google.com/file/d/1zjEQd8oIepy0oU9HcEBuvozbumdYCX8z/view))
 
    1) bidmadsdk modul의 libs에 있는 CaulySDK-3.5.09를 CaulySDK-3.5.11로 교체
+   2) bidmadsdk modul의 build.gradle에서 아래와 같이 Cauly 정보를 변경.
 
    ```
            implementation(name: 'CaulySDK-3.5.11', ext: 'aar')
    ```
 
-2. build.gradle : app의 dependencies에서 bidmadSDK 버전을 1.10.6으로 변경
+2. BidmadSDK 버전 업데이트
+   1) build.gradle : app의 dependencies에서 bidmadSDK 버전을 1.10.6으로 변경
 
    ```
        implementation 'com.adop.sdk:bidmad-androidx:1.10.6'  //Androidx 사용자
@@ -27,5 +29,5 @@
 
 ### **_Unity Project_**
 
-1. Cauly aar 교체
-   *Android 버전 SDK 사용자
+1. CaulySDK 업데이트(CaulySDK.aar은 [패키지에서 다운로드](https://drive.google.com/file/d/1SAUAhl3AQeWAN0BQD8WCy4sjgMjhv31f/view))
+   Plugins > Android > CaulySDK-3.5.09를 CaulySDK-3.5.11로 교체
