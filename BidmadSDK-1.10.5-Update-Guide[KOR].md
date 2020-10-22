@@ -23,7 +23,7 @@
    ```
       classpath 'com.android.tools.build:gradle:3.5.4'
    ```
-3. build.gradle(app level)에서 bidmadSDK version을 1.10.4로 변경
+3. build.gradle(app level)에서 bidmadSDK version을 1.10.5로 변경
    ```
       implementation 'com.adop.sdk:bidmad-android:1.10.5' // android버전 사용자
       implementation 'com.adop.sdk:bidmad-androidx:1.10.5'// androidx버전 사용자
