@@ -3,7 +3,7 @@
 -------
 
 The Ad Network library has been updated to support Android 11 from version 1.10.6.
-*The libraries provided in the latest version support AndroidX, so please follow [the migration guide] to migrate your project to AndroidX.
+*The libraries provided in the latest version support AndroidX, so please follow [the migration guide](https://github.com/bidmad/SDK/wiki/AndroidX-Support-Library-migration-request) to migrate your project to AndroidX.
 
 --------
 
