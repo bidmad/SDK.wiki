@@ -64,7 +64,7 @@ If you are updating to version 1.10.5, please follow the procedure below to chan
 *Unity gradle lib path<br>
    &nbsp;&nbsp;Unity\Hub\Editor\Version\PlaybackEngines\AndroidPlayer\Tools\gradle\lib
 
-4. Change bidmadSDK version to 1.10.4 in the Gradle file<br>
+4. Change bidmadSDK version to 1.10.5 in the Gradle file<br>
 *2019.04 Version - baseProjectTemplate.gradle<br>
 *Versions lower than 2019.04 - mainTemplate.gradle
    ```
