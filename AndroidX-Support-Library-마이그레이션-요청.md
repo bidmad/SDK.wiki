@@ -1,7 +1,7 @@
 ## AndroidX Support Library 마이그레이션 요청
 -------
 Android 11지원을 위해 1.10.6 버전이 배포 되었습니다.<br> 
-1.10.6 부터는 AndroidX로만 제공되기 때문에 현재 사용하시는 프로젝트에서 Android Support Library(API 28이하) 사용하고 계신 고객님들은 아래 가이드에 따라<br>
+1.10.6 부터는 AndroidX로만 제공되기 때문에 현재 사용하시는 프로젝트에서 Android Support Library(API 28이하) 사용하고 계신 고객님들은 아래 가이드에 따라
 AndroidX Support Library로 마이그레이션을 진행 부탁 드립니다.
 
 2018/9 AndroidX Support Library 출시 이후 현재 2020/10 대다수의 라이브러리들이 AndroidX로 마이그레이션 되어 최신 버전의 경우 AndroidX로 제공되고 있습니다. Ad Network들의 최신 라이브러리 역시 AndroidX로 배포 되고 있어 Android Support Library에서는 지원이 어려워 1.10.6 버전부터는 Android Support Library 버전이 지원 되지 않는 점 양해 부탁 드립니다.
