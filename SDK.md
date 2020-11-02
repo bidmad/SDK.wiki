@@ -7,7 +7,7 @@
 ###  [[KOR] Android Document](https://docs.google.com/document/d/1d0cntF3T8NlKLWLWjbB-hICF2qIa9bcZXnYsIEFsW8E/edit#)
 ### [AndroidX SDK&Sample](https://drive.google.com/file/d/1zjEQd8oIepy0oU9HcEBuvozbumdYCX8z/view?usp=sharing)
 
-### *legacy version Android Support Library.
+### *Android Support Library(legacy version)
 ### [Android SDK&Sample](https://drive.google.com/file/d/1JJS1XWUjv93sEG0_D5TeNmI3QRXHfW4d/view?usp=sharing)
 
 # iOS (Objective-C) ( Updated 2020.10.23 / Version V 2.0.0)
