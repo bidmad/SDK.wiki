@@ -6,9 +6,7 @@
 ###  [[KOR] Android Setting Guide](https://docs.google.com/document/d/1Y_AfCRJUOWWle1wiCRWAyhz1fBXngH2x4K0_zyfpQYM/edit?usp=sharing)
 ###  [[KOR] Android Document](https://docs.google.com/document/d/1d0cntF3T8NlKLWLWjbB-hICF2qIa9bcZXnYsIEFsW8E/edit#)
 ### [AndroidX SDK&Sample](https://drive.google.com/file/d/1zjEQd8oIepy0oU9HcEBuvozbumdYCX8z/view?usp=sharing)
-
-### *Android Support Library(legacy version)
-### [Android SDK&Sample](https://drive.google.com/file/d/1JJS1XWUjv93sEG0_D5TeNmI3QRXHfW4d/view?usp=sharing)
+### [Android SDK&Sample](https://drive.google.com/file/d/1JJS1XWUjv93sEG0_D5TeNmI3QRXHfW4d/view?usp=sharing) (Android Support Library / legacy version)
 
 # iOS (Objective-C) ( Updated 2020.10.23 / Version V 2.0.0)
 
@@ -25,9 +23,7 @@
 
 ### *Android Part
 ### [Unity 2019/2018/2017 - Android X, 2020.11.02 / 1.10.7](https://drive.google.com/file/d/1SAUAhl3AQeWAN0BQD8WCy4sjgMjhv31f/view?usp=sharing)
-
-### *Android Support Library(legacy version)
-### [Unity 2019/2018/2017 - Android, 2020.10.16 / 1.10.5](https://drive.google.com/file/d/1JZBlTAnbWwT_PWDDAuxJ_nj-i6UsQoqp/view?usp=sharing)
+### [Unity 2019/2018/2017 - Android, 2020.10.16 / 1.10.5](https://drive.google.com/file/d/1JZBlTAnbWwT_PWDDAuxJ_nj-i6UsQoqp/view?usp=sharing) (Android Support Library / legacy version)
 <!--### [Unity 5.6 - Android, 2020.05.19](https://drive.google.com/open?id=1mrjRUMW9gY4EB2MLMn0ffm2jT0zGbwgJ)
 ### [Unity 5.6 - AndroidX, 2020.05.19](https://drive.google.com/open?id=1CwGvgpyTF8dMFwkk5blrYYpkNivJ5wHS)-->
 [참고] UnityPackage builde set up - AOS
