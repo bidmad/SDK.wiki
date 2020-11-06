@@ -11,8 +11,8 @@
 
 1. CaulySDK 업데이트(CaulySDK.aar은 [샘플에서 다운로드](https://drive.google.com/file/d/1zjEQd8oIepy0oU9HcEBuvozbumdYCX8z/view))
 
-   1) bidmadsdk modul의 libs에 있는 CaulySDK-3.5.09를 CaulySDK-3.5.11로 교체
-   2) bidmadsdk modul의 build.gradle에서 아래와 같이 Cauly 정보를 변경.
+   1) bidmadsdk module의 libs에 있는 CaulySDK-3.5.09를 CaulySDK-3.5.11로 교체
+   2) bidmadsdk module의 build.gradle에서 아래와 같이 Cauly 정보를 변경.
 
    ```
            implementation(name: 'CaulySDK-3.5.11', ext: 'aar')
