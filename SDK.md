@@ -1,4 +1,4 @@
-# AndroidX( Updated 2020.11.20 / newset Version : 1.10.12)
+# AndroidX( Updated 2020.11.27 / newset Version : 1.11.0)
 ### *From 1.10.6, only AndroidX version is supported.
 
 ###  [[ENG] Android Setting Guide](https://docs.google.com/document/d/1s-UWpMr01SMYkzm64ouiUVWG5J0PBvygnl_w3ULGGx0/edit?usp=sharing)
@@ -6,7 +6,7 @@
 ###  [[KOR] Android Setting Guide](https://docs.google.com/document/d/1Y_AfCRJUOWWle1wiCRWAyhz1fBXngH2x4K0_zyfpQYM/edit?usp=sharing)
 ###  [[KOR] Android Document](https://docs.google.com/document/d/1d0cntF3T8NlKLWLWjbB-hICF2qIa9bcZXnYsIEFsW8E/edit#)
 ### [AndroidX SDK&Sample](https://drive.google.com/file/d/1zjEQd8oIepy0oU9HcEBuvozbumdYCX8z/view?usp=sharing)
-### [Android SDK&Sample](https://drive.google.com/file/d/1JJS1XWUjv93sEG0_D5TeNmI3QRXHfW4d/view?usp=sharing) (Android Support Library / legacy version)
+<!--### [Android SDK&Sample](https://drive.google.com/file/d/1JJS1XWUjv93sEG0_D5TeNmI3QRXHfW4d/view?usp=sharing) (Android Support Library / legacy version)-->
 
 # iOS (Objective-C) ( Updated 2020.11.23 / Version V2.0.2)
 
@@ -22,13 +22,13 @@
 
 
 ### *Android Part
-### [Unity 2019/2018/2017 - Android X, 2020.11.20 / 1.10.12](https://drive.google.com/file/d/1SAUAhl3AQeWAN0BQD8WCy4sjgMjhv31f/view?usp=sharing)
-### [Unity 2019/2018/2017 - Android, 2020.10.16 / 1.10.5](https://drive.google.com/file/d/1JZBlTAnbWwT_PWDDAuxJ_nj-i6UsQoqp/view?usp=sharing) (Android Support Library / legacy version)
+### [Unity 2019/2018/2017 - Android X, 2020.11.27 / 1.10.12](https://drive.google.com/file/d/1aHSJ4TPYtv1h8C2KzQhJ7rkF8tUok4xX/view?usp=sharing)
+<!--### [Unity 2019/2018/2017 - Android, 2020.10.16 / 1.10.5](https://drive.google.com/file/d/1JZBlTAnbWwT_PWDDAuxJ_nj-i6UsQoqp/view?usp=sharing) (Android Support Library / legacy version)-->
 <!--### [Unity 5.6 - Android, 2020.05.19](https://drive.google.com/open?id=1mrjRUMW9gY4EB2MLMn0ffm2jT0zGbwgJ)
 ### [Unity 5.6 - AndroidX, 2020.05.19](https://drive.google.com/open?id=1CwGvgpyTF8dMFwkk5blrYYpkNivJ5wHS)-->
 [참고] UnityPackage builde set up - AOS
 1. 2017버전에서는 AndroidManifest.xml에서 android:icon="@mipmap/app_icon"을 android:icon="@drawable/app_icon"로 변경
-2. 2019.04 버전부터 Gradle 파일이 다르게 동작하므로 mainTemplate.gradle 대신([Android](https://drive.google.com/file/d/1M6FfHeDCcpW_1Euas8FylpgrrzDdeHcm/view?usp=sharing) Gradle | [AndroidX](https://drive.google.com/file/d/19wtoHvcas6Xq7nIuR5bS56Im0x-6XsIT/view?usp=sharing) Gradle)을 적용
+2. 2019.04 버전부터 Gradle 파일이 다르게 동작하므로 mainTemplate.gradle 대신([AndroidX](https://drive.google.com/file/d/1E0-9InIiY65XDaSULh9PPTL7Szi57qBy/view?usp=sharing) Gradle)을 적용
 ### *iOS Part ( 2020.10.23 newestset Version 2.0.0)
 ### [Unity - iOS, 2020.05.19](https://drive.google.com/open?id=1o9jQGGiOQkMK3SZapks9b3qxPcLbbFRr)
 ### [Unity - iOS, 2020.07.01](https://drive.google.com/file/d/15WZ1NNVdLIrccOtz7Ps61lbZYd9o7DoV/view?usp=sharing)
