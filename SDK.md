@@ -21,8 +21,8 @@
 ### [[ENG] Unity Sample Code](https://docs.google.com/document/d/1oq5kBsMpBx1t145SU_Pdx21pbu2mSQJqiRjT0SeOPKo/edit?usp=sharing)
 
 
-### *Android Part
-### [Unity 2019/2018/2017 - AndroidX-g, 2020.11.27 / 1.0.0](https://drive.google.com/file/d/1aHSJ4TPYtv1h8C2KzQhJ7rkF8tUok4xX/view?usp=sharing)
+### *Android Part ( 2020.11.27 / newestset Version AndroidX-g 1.0.0)
+### [Unity 2019/2018/2017](https://drive.google.com/file/d/1aHSJ4TPYtv1h8C2KzQhJ7rkF8tUok4xX/view?usp=sharing)
 <!--### [Unity 2019/2018/2017 - Android, 2020.10.16 / 1.10.5](https://drive.google.com/file/d/1JZBlTAnbWwT_PWDDAuxJ_nj-i6UsQoqp/view?usp=sharing) (Android Support Library / legacy version)-->
 <!--### [Unity 5.6 - Android, 2020.05.19](https://drive.google.com/open?id=1mrjRUMW9gY4EB2MLMn0ffm2jT0zGbwgJ)
 ### [Unity 5.6 - AndroidX, 2020.05.19](https://drive.google.com/open?id=1CwGvgpyTF8dMFwkk5blrYYpkNivJ5wHS)-->
