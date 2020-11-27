@@ -62,9 +62,10 @@
 ----
 
 ### **_Unity Project_**
+*Unity에서 사용하는 SDK 명칭이 com.adop.sdk:bidmad-androidx에서 com.adop.sdk:bidmad-androidx-g로 변경되었습니다.
+*com.adop.sdk:bidmad-androidx-g에서는 com.android.tools.build:gradle:3.5.4 이하 버전 사용이 가능합니다.
 
 1. Gradle 파일 내 allprojects allprojects > repositories 태그의 내용을 수정
-
    *2019.04 버전-baseProjectTemplate.gradle, 2019.04 이전 버전-mainTemplate.gradle
    1) Old Version 스크립트를 제거하고 New Version 스크립트를 추가.
    ```
@@ -104,7 +105,6 @@
 2. Plugins > Android 폴더 내 CaulySDK aar파일 제거
 3. Gradle 파일 내 bidmadSDK version 변경<br>
 *2019.04 버전-launcherTemplate.gradle, 2019.04 이전 버전-mainTemplate.gradle<br>
-*Unity에서 사용하는 SDK 명칭이 com.adop.sdk:bidmad-androidx에서 com.adop.sdk:bidmad-androidx-g로 변경되었습니다.
    ```
       implementation 'com.adop.sdk:bidmad-androidx-g:1.0.0'
    ```
