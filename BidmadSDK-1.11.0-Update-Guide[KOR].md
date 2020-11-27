@@ -65,7 +65,7 @@
 *Unity에서 사용하는 SDK 명칭이 com.adop.sdk:bidmad-androidx에서 com.adop.sdk:bidmad-androidx-g로 변경되었습니다.
 *com.adop.sdk:bidmad-androidx-g에서는 com.android.tools.build:gradle:3.5.4 이하 버전 사용이 가능합니다.
 
-1. Gradle 파일 내 allprojects allprojects > repositories 태그의 내용을 수정
+1. Gradle 파일 내 allprojects > repositories 태그의 내용을 수정
    *2019.04 버전-baseProjectTemplate.gradle, 2019.04 이전 버전-mainTemplate.gradle
    1) Old Version 스크립트를 제거하고 New Version 스크립트를 추가.
    ```
