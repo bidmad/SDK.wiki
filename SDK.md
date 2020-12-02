@@ -32,7 +32,7 @@
 3. bidmad-androidx에서 bidmad-androidx-g로 SDK 명칭 변경
 ### *iOS Part ( 2020.12.02 newestset Version 2.0.2)
 
-### [Unity - iOS, 2020.12.02](https://drive.google.com/file/d/1FWgvNIG0VLrBFFNe4N8Fm4ibfYNxLAis/view?usp=sharing)\
+### [Unity - iOS, 2020.12.02](https://drive.google.com/file/d/1FWgvNIG0VLrBFFNe4N8Fm4ibfYNxLAis/view?usp=sharing)
 ### [MoPub 프레임워크 다운로드](https://drive.google.com/open?id=1qDftwZLoH4HpAIyOBlV9X0MxRB7Ueyhd)
 ### [PersonalizedAdConsent 프레임워크 다운로드](https://drive.google.com/file/d/1RaDviZZak5AjqXCoS9Repw77MSZ1VU_j/view?usp=sharing)
-### [가이드] Unity 프로젝트 Settings 상세가이드 (https://drive.google.com/open?id=1qDftwZLoH4HpAIyOBlV9X0MxRB7Ueyhd)
+### [Unity 프로젝트 Settings 상세가이드](https://drive.google.com/open?id=1qDftwZLoH4HpAIyOBlV9X0MxRB7Ueyhd)
