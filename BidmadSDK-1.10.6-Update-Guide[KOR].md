@@ -2,7 +2,7 @@
 
 -------
 
-1.10.6 버전에서 Android 11 지원을 위해 Ad Network 라이브러리가 업데이트 되었습니다. 
+1.10.6 버전에서 Android 11 지원을 위해 Ad Network 라이브러리가 업데이트 되었습니다.<br> 
 *최신 버전에서 제공되는 라이브러리들은 AndroidX를 지원하므로 [마이그레이션 가이드](https://github.com/bidmad/SDK/wiki/AndroidX-Support-Library-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EC%9A%94%EC%B2%AD)에 따라 프로젝트를 AndroidX로 마이그레이션 부탁 드립니다.
 
 --------
