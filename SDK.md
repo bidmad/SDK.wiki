@@ -8,7 +8,7 @@
 ### [Sample Downlaod](https://drive.google.com/file/d/1zjEQd8oIepy0oU9HcEBuvozbumdYCX8z/view?usp=sharing)
 <!--### [Android SDK&Sample](https://drive.google.com/file/d/1JJS1XWUjv93sEG0_D5TeNmI3QRXHfW4d/view?usp=sharing) (Android Support Library / legacy version)-->
 
-# iOS (Objective-C) ( Updated 2021.02.16 / Version V2.4.0)
+# iOS (Objective-C) ( Updated 2021.02.27 / Version V2.5.0)
 
 ###  [[ENG] IOS Start Guide](https://docs.google.com/document/d/16YE-LziPVsALEcfFz7L4ZyW4SvcDjRzbNpQ_Wqdq7cQ/edit?usp=sharing)
 ###  [[KOR] IOS Start Guide](https://docs.google.com/document/d/1wM8GJAkKKgRcYDDgLqqRGLWJExShLYmVzmwtAPGWQ1M/edit?usp=sharing)
