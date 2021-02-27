@@ -11,3 +11,4 @@
    8) BidmadSDK 1.11.0 Update Guide ([KOR](https://github.com/bidmad/SDK/wiki/BidmadSDK-1.11.0-Update-Guide%5BKOR%5D) | [ENG](https://github.com/bidmad/SDK/wiki/BidmadSDK-1.11.0-Update-Guide%5BENG%5D))
    9) BidmadSDK 1.12.0 Update Guide ([KOR](https://github.com/bidmad/SDK/wiki/BidmadSDK-1.12.0-Update-Guide%5BKOR%5D) | [ENG](https://github.com/bidmad/SDK/wiki/BidmadSDK-1.12.0-Update-Guide%5BENG%5D))
 3. iOS Notice
+   1) Preparing for iOS 14 ([KOR](https://github.com/bidmad/SDK/wiki/Preparing-for-iOS-14%5BKOR%5D) | [ENG](https://github.com/bidmad/SDK/wiki/Preparing-for-iOS-14%5BENG%5D))
