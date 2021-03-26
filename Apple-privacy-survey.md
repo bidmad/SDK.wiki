@@ -9,8 +9,8 @@
       <th width="15%">항목</th>
       <th width="50%">설명</th>
       <th width="10%">수집 여부</th>
-      <th width="10%">수집 주체</th>
-      <th width="25%">비고</th>
+      <th width="15%">수집 주체</th>
+      <th width="20%">비고</th>
     </tr>
   </thead>
   <tbody>
