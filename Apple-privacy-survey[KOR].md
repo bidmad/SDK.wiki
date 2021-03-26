@@ -220,7 +220,7 @@
       <td>계정 또는 개인의 구입 항목 또는 구입 경향</td>
       <td align="center">O</td>
       <td>Ad Network</td>
-      <td></td>
+      <td>Tapjoy 광고 한정으로 CPA 오퍼 전환 광고 대한 정보 수집</td>
     </tr>
     <tr>
       <th colspan=5 align="left">12. 사용 데이터</th>
