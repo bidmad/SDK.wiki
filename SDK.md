@@ -15,7 +15,7 @@
 ### [SDK 및 관련 Frameworks](https://drive.google.com/file/d/1zC0NnWXkf_AAeFGsCMjBL8Tk_6C9L3-S/view?usp=sharing)
 ### [샘플예제](https://drive.google.com/file/d/1lSQwQ3_XxiRmwEE2ViVWWd0XtPVD6S3y/view?usp=sharing)
 ### iOS14 준비 ([KOR](https://github.com/bidmad/SDK/wiki/Preparing-for-iOS-14%5BKOR%5D) | [ENG](https://github.com/bidmad/SDK/wiki/Preparing-for-iOS-14%5BENG%5D))
-### Apple Privacy Survey ([KOR](https://github.com/bidmad/SDK/wiki/Apple-privacy-survey%5BKOR%5D) | [ENG](https://github.com/bidmad/SDK/wiki/Apple-privacy-survey%5BENG%5D))
+### Apple Store Privacy Survey ([KOR](https://github.com/bidmad/SDK/wiki/Apple-privacy-survey%5BKOR%5D) | [ENG](https://github.com/bidmad/SDK/wiki/Apple-privacy-survey%5BENG%5D))
 
 # Unity
 ### Unity Plugin 연동은 [이곳](https://github.com/bidmad/Bidmad-Unity)에서 확인 바랍니다.
