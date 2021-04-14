@@ -123,12 +123,12 @@ In other ad networks, the interface is configured to deliver the value of the us
 
 If you want to use the GDPR Interface, develop a pop-up to obtain user consent and then call the GDPR Interface according to the pop-up result.
 
-#### GDPR Europe Area Setting
+#### GDPR Europe Area Setting (If in Europe, set the following code to YES)
 ```cpp
 [BIDMADGDPR setUseArea:YES];
 ```
 
-#### GDPR Consent Setting
+#### GDPR Consent Setting (If consented, set the following code to YES)
 ```cpp
 [BIDMADGDPR setGDPRSetting:YES];
 ```
