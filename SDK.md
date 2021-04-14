@@ -1,4 +1,4 @@
-# AndroidX( Updated 2021.02.16 / newset Version : 1.12.0)
+# AndroidX( Updated 2021.04.14 / newset Version : 1.13.0)
 ### *From 1.10.6, only AndroidX version is supported.
 
 ###  [[ENG] Android Setting Guide](https://docs.google.com/document/d/1s-UWpMr01SMYkzm64ouiUVWG5J0PBvygnl_w3ULGGx0/edit?usp=sharing)
