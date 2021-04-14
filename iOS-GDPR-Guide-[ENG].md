@@ -1,7 +1,7 @@
 # Requesting Consent from European Users(GDPR)
 
-Interface for GDPR (EU General Data Protection Regulation) provided by AdNetwork SDK linked with Bidmad is provided.
-As there are different interfaces depending on the Ad Network, Bidmad provide a total of two interfaces, so please use the interface that suits your network.
+Interface for GDPR (EU General Data Protection Regulation) provided by AdNetwork SDK linked with Bidmad is provided.<br>
+As there are different interfaces depending on the Ad Network, Bidmad provide a total of two interfaces, so please use the interface that suits your network.<br>
 
 *Some networks do not provide the GDPR Interface, so please inquire before applying the GDPR.
 
@@ -9,9 +9,9 @@ As there are different interfaces depending on the Ad Network, Bidmad provide a 
 
 ### Google GDPR Interface
 
-Google sets up a user consent pop-up through the Funding Choices platform and exposes it to users through the UMP SDK.
-Google GDPR Interface is a wrapper interface for UMP SDK provided by Google (Admob / Admanager).
-If you applied Google GDPR through UMP SDK before Bidmad, you don't need to change to the interface provided by Bidmad.
+Google sets up a user consent pop-up through the Funding Choices platform and exposes it to users through the UMP SDK.<br>
+Google GDPR Interface is a wrapper interface for UMP SDK provided by Google (Admob / Admanager).<br>
+If you applied Google GDPR through UMP SDK before Bidmad, you don't need to change to the interface provided by Bidmad.<br>
 
 After creating the user consent pop-up form in Funding Choices, follow the instructions below to request the user consent.
 
@@ -118,8 +118,9 @@ gdprUMP = [[BIDMADGDPRforGoogle alloc] initWith:self];
 
 ### GDPR Interface
 
-This is an interface to the GDPR provided by other ad networks excluding Google (Admob / Admanager).
-In other ad networks, the interface is configured to deliver the value of the user consent result (agree / disagree) to the SDK when requesting an advertisement. The GDPR Interface provided by Bidmad delivers the result of user consent to each Ad Network's SDK.
+This is an interface to the GDPR provided by other ad networks excluding Google (Admob / Admanager).<br>
+In other ad networks, the interface is configured to deliver the value of the user consent result (agree / disagree) to the SDK when requesting an advertisement.<br>
+The GDPR Interface provided by Bidmad delivers the result of user consent to each Ad Network's SDK.
 
 If you want to use the GDPR Interface, develop a pop-up to obtain user consent and then call the GDPR Interface according to the pop-up result.
 
