@@ -1,4 +1,4 @@
-# AndroidX( Updated 2021.04.14 / newset Version : 1.13.0)
+# AndroidX( Updated 2021.04.14 / Version : 1.13.0)
 ### *From 1.10.6, only AndroidX version is supported.
 
 ###  [[ENG] Android Setting Guide](https://docs.google.com/document/d/1s-UWpMr01SMYkzm64ouiUVWG5J0PBvygnl_w3ULGGx0/edit?usp=sharing)
@@ -9,7 +9,7 @@
 <!--### [Android SDK&Sample](https://drive.google.com/file/d/1JJS1XWUjv93sEG0_D5TeNmI3QRXHfW4d/view?usp=sharing) (Android Support Library / legacy version)-->
 ### Android GDPR Guide([KOR](https://github.com/bidmad/SDK/wiki/Android-GDPR-Guide-%5BKOR%5D)|[ENG](https://github.com/bidmad/SDK/wiki/Android-GDPR-Guide-%5BENG%5D))
 
-# iOS (Objective-C) ( Updated 2021.04.14 / newset Version : 2.6.0)
+# iOS (Objective-C) ( Updated 2021.04.14 / Version : 2.6.0)
 
 ###  [[ENG] IOS Start Guide](https://docs.google.com/document/d/16YE-LziPVsALEcfFz7L4ZyW4SvcDjRzbNpQ_Wqdq7cQ/edit?usp=sharing)
 ###  [[KOR] IOS Start Guide](https://docs.google.com/document/d/1wM8GJAkKKgRcYDDgLqqRGLWJExShLYmVzmwtAPGWQ1M/edit?usp=sharing)
