@@ -123,12 +123,12 @@ Bidmad에서 제공하는 GDPR Interface는 사용자 동의 결과를 각 Ad Ne
 
 GDPR Interface를 사용하고자 하시는 경우 사용자 동의를 받기 위한 팝업을 개발 하신 후 팝업 결과에 따라 GDPR Interface를 호출바랍니다.
 
-#### GDPR 유럽 지역 세팅
+#### GDPR 유럽 지역 세팅 (유럽일 경우, YES / 아닐 경우, NO)
 ```cpp
 [BIDMADGDPR setUseArea:YES];
 ```
 
-#### GDPR 동의 세팅
+#### GDPR 동의 세팅 (동의 했을 경우, YES / 아닐 경우, NO)
 ```cpp
 [BIDMADGDPR setGDPRSetting:YES];
 ```
