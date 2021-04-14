@@ -7,6 +7,7 @@
 ###  [[KOR] Android Document](https://docs.google.com/document/d/1d0cntF3T8NlKLWLWjbB-hICF2qIa9bcZXnYsIEFsW8E/edit#)
 ### [Sample Downlaod](https://drive.google.com/file/d/1zjEQd8oIepy0oU9HcEBuvozbumdYCX8z/view?usp=sharing)
 <!--### [Android SDK&Sample](https://drive.google.com/file/d/1JJS1XWUjv93sEG0_D5TeNmI3QRXHfW4d/view?usp=sharing) (Android Support Library / legacy version)-->
+### Android GDPR Guide([KOR](https://github.com/bidmad/SDK/wiki/Android-GDPR-Guide-%5BKOR%5D)|[ENG](https://github.com/bidmad/SDK/wiki/Android-GDPR-Guide-%5BENG%5D))
 
 # iOS (Objective-C) ( Updated 2021.02.27 / Version V2.5.0)
 
@@ -15,7 +16,8 @@
 ### [SDK 및 관련 Frameworks](https://drive.google.com/file/d/1zC0NnWXkf_AAeFGsCMjBL8Tk_6C9L3-S/view?usp=sharing)
 ### [샘플예제](https://drive.google.com/file/d/1lSQwQ3_XxiRmwEE2ViVWWd0XtPVD6S3y/view?usp=sharing)
 ### iOS14 준비 ([KOR](https://github.com/bidmad/SDK/wiki/Preparing-for-iOS-14%5BKOR%5D) | [ENG](https://github.com/bidmad/SDK/wiki/Preparing-for-iOS-14%5BENG%5D))
-### Apple Store Privacy Survey ([KOR](https://github.com/bidmad/SDK/wiki/Apple-privacy-survey%5BKOR%5D) | [ENG](https://github.com/bidmad/SDK/wiki/Apple-privacy-survey%5BENG%5D))
+### Apple Store Privacy Survey ([KOR](https://github.com/bidmad/SDK/wiki/Apple-privacy-survey%5BKOR%5D) | [ENG]
+### iOS GDPR Guide([KOR](https://github.com/bidmad/SDK/wiki/iOS-GDPR-Guide-%5BKOR%5D)|[ENG](https://github.com/bidmad/SDK/wiki/Android-GDPR-Guide-%5BENG%5D))(https://github.com/bidmad/SDK/wiki/iOS-GDPR-Guide-%5BENG%5D))
 
 # Unity
 ### Unity Plugin 연동은 [이곳](https://github.com/bidmad/Bidmad-Unity)에서 확인 바랍니다.
