@@ -1,308 +1,154 @@
-# BidmadPlugin
+# Requesting Consent from European Users(GDPR)
 
-BidmadPlugin is a plugin for using Bidmad, a mobile app advertisement SDK, in Unity.<br>
-You can use the plugin to serve banner/interstitial/reward ads in your Unity mobile app.<br>
+Interface for GDPR (EU General Data Protection Regulation) provided by AdNetwork SDK linked with Bidmad is provided.<br>
+As there are different interfaces depending on the Ad Network, Bidmad provide a total of two interfaces, so please use the interface that suits your network.
 
-## Getting started
-- [Download the latest sample project](https://github.com/bidmad/Bidmad-Unity/archive/master.zip)
-- [Download the latest plugin](https://github.com/bidmad/Bidmad-Unity/releases/download/2.7.0/BidmadUnityPlugin_2.7.0.unitypackage)
+*Some networks do not provide the GDPR Interface, so please inquire before applying the GDPR.
 
-### 1. Add Plugin
-#### 1.1 Android
+------
 
-1. Import the latest downloaded SDK to the project.<br>
-2. Find the [apply plugin:'com.android.application'] code in the mainTemplate.gradle file in the project and declare the path to the Bidmad Gradle file under it.<br>
+### Google GDPR Interface
 
-```cpp
-apply plugin: 'com.android.application'
+Google sets up a user consent pop-up through the Funding Choices platform and exposes it to users through the UMP SDK.<br>
+Google GDPR Interface is a wrapper interface for UMP SDK provided by Google (Admob / Admanager).<br>
+If you applied Google GDPR through UMP SDK before Bidmad, you don't need to change to the interface provided by Bidmad.
 
-apply from: "${getRootDir()}/../../Assets/Plugins/Android/bidmad/bidmad.gradle" //Path of Bidmad Gradle.
-```
-*Bidmad uses the AndroidX library. If it is not an AndroidX project, please migrate to AndroidX.
+After creating the user consent pop-up form in Funding Choices, follow the instructions below to request the user consent.
 
-#### 1.2 iOS
+1. Object initialization and callback listener settings
 
-1. Import the latest downloaded SDK to the project.<br>
-2. Change the settings in the project's Build Settings.<br>
-- Set Enable BitCode = No<br>
-- Add Other Linker Flags = -ObjC<br>
-3. Add GADApplicationIdentifier to info.plist.<br>
-*GADApplicationIdentifier can be found in Google Admob.
-```
-    <key>GADApplicationIdentifier</key>
-    <string>ca-app-pub-XXXXXX~XXXXXX</string>
-```
-4. For 2019.03 and later versions, manually add bidmad_assets.bundle to [Build Phases > Capy Bundle Resources] of Unity-iPhone target.
-5. Follow the [guide](https://github.com/bidmad/Bidmad-Unity/wiki/Preparing-for-iOS-14%5BENG%5D) to apply app tracking transparency approval request pop-up and SKAdNetwork.
+   Initialize the object and set up a callback listener to call the function and receive the response result.
 
-If you're looking for a guide to the privacy requirements of the Apple Store, [see here](https://github.com/bidmad/Bidmad-Unity/wiki/Apple-privacy-survey%5BENG%5D).
-
-### 2. Using Plugin
-
-#### 2.1 Banner
-
-- Create BidmadBanner to request banner advertisement. At this time, you must pass the height (y) value
-```cpp
-    static BidmadBanner banner;
-
-    public void LoadBannerAd()
-    {
-#if UNITY_ANDROID
-        banner = new BidmadBanner("Your Android ZoneId", 0);
-#elif UNITY_IOS
-        banner = new BidmadBanner("Your iOS ZoneId", 0);
-#endif
-        banner.load();
-    }
-
-#if UNITY_ANDROID
-    private void OnApplicationPause(bool pause)
-    {
-        if (pause)
-        {
-            banner.pauseBanner();
-        }
-        else
-        {
-            banner.resumeBanner();
-        }
-    }
-#endif
-```
-
-
-#### 2.2 Interstitial
-
-- Create BidmadInterstitial to request interstitial ad.
-- Before displaying an interstitial ad, check whether the ad is loaded through isLoaded.
-```cpp
-    static BidmadInterstitial interstitial;
-
-    public void LoadInterstitialAd()
-    {
-#if UNITY_ANDROID
-        if (interstitial == null)
-            interstitial = new BidmadInterstitial("Your Android ZoneId");
-#elif UNITY_IOS
-        if (interstitial == null)
-            interstitial = new BidmadInterstitial("Your iOS ZoneId");
-#endif
-        interstitial.load();
-    }
-
-    public void ShowInterstitialAd()
-    {
-#if UNITY_ANDROID || UNITY_IOS
-        if (interstitial.isLoaded())
-        {
-            interstitial.show();
-        }
-#endif
-    }
-```
-
-#### 2.3 Reward
-
-- BidmadInterstitial is created to request a reward ad.
-- Before displaying an reward ad, check whether the ad is loaded through isLoaded.
-```cpp
-    static BidmadReward reward;
-
-    public void LoadRewardAd()
-    {
-#if UNITY_ANDROID
-        if (reward == null)
-            reward = new BidmadReward("Your Android ZoneId");
-#elif UNITY_IOS
-        if (reward == null)
-            reward = new BidmadReward("Your iOS ZoneId");
-#endif
-        reward.load();
-
-        reward.setRewardLoadCallback(OnRewardLoad);
-        reward.setRewardShowCallback(OnRewardShow);
-        reward.setRewardFailCallback(OnRewardFail);
-        reward.setRewardCompleteCallback(OnRewardComplete);
-        reward.setRewardSkipCallback(OnRewardSkip);
-        reward.setRewardCloseCallback(OnRewardClose);
-    }
-
-    public void ShowRewardAd()
-    {
-#if UNITY_ANDROID || UNITY_IOS
-        if (reward.isLoaded())
-        {
-            reward.show();
-        }
-#endif
-    }
-```
-
-### 3 Callback
-
-- Plugin provides Callback such as Load / Show / Fail according to the advertisement type.<br>
-- If separate processing is required for the corresponding action, register a function to handle it.
-- To use Callback, BidmadManager must be registered as GameObject.
-```cpp
-    GameObject bidmadManager = new GameObject("BidmadManager");
-    bidmadManager.AddComponent<BidmadManager>();
-    DontDestroyOnLoad(bidmadManager);
-```
-
-
-#### 3.1 Banner Callback
-```cpp
-....
-    banner.setBannerLoadCallback(OnBannerLoad);
-    banner.setBannerFailCallback(OnBannerFail);
-    banner.setBannerClickCallback(OnBannerClick);
+```java
+import 'package:bidmad_plugin/FlutterBidmadCommon.dart';
+import 'package:bidmad_plugin/FlutterBidmadGDPRforGoogle.dart';
 ...
-    void OnBannerLoad()
-    {
-        Debug.Log("OnBannerLoad Deletgate Callback Complate!!!");
-    }
-
-    void OnBannerFail()
-    {
-        Debug.Log("OnBannerFail Deletgate Callback Complate!!!");
-    }
-
-    void OnBannerClick()
-    {
-        Debug.Log("OnBannerClick Deletgate Callback Complate!!!");
-    }
-```
-#### 3.2 Interstitial Callback
-```cpp
-....
-    interstitial.setInterstitialLoadCallback(OnInterstitialLoad);
-    interstitial.setInterstitialShowCallback(OnInterstitialShow);
-    interstitial.setInterstitialFailCallback(OnInterstitialFail);
-    interstitial.setInterstitialCloseCallback(OnInterstitialClose);
+FlutterBidmadCommon common;
+FlutterBidmadGDPRforGoogle googleGDPRConsent;
 ...
-    void OnInterstitialLoad()
-    {
-        Debug.Log("OnInterstitialLoad Deletgate Callback Complate!!!");
-    }
-
-    void OnInterstitialShow()
-    {
-        Debug.Log("OnInterstitialShow Deletgate Callback Complate!!!");
-    }
-
-    void OnInterstitialFail()
-    {
-        Debug.Log("OnInterstitialFail Deletgate Callback Complate!!!");
-    }
-
-    void OnInterstitialClose()
-    {
-        Debug.Log("OnInterstitialClose Deletgate Callback Complate!!!");
-    }
+common.initGDPRChannel().then((value) {
+    String _channelNm = value;
+    googleGDPRConsent = FlutterBidmadGDPRforGoogle(channelName: _channelNm);
+    googleGDPRConsent.setListener(
+            onConsentFormDismissed: (String errorDescription) { ... }, 
+            onConsentFormLoadFailure: (String errorDescription) { ... }, 
+            onConsentFormLoadSuccess: () { ... }
+            onConsentInfoUpdateFailure: (String errorDescription) { ... }, 
+            onConsentInfoUpdateSuccess: () { ... })
 ```
-#### 3.3 Reward Callback
-```cpp
+
+2. Request up-to-date consent information
+
+   Request an update to user consent information to see if user consent is required.<br>
+   If you receive a success response, it is recommended to call is Consent Form Available to check if the form is accessible and then call loadForm.
+
+```java
+googleGDPRConsent.requestConsentInfoUpdate();
+
 ....
-    reward.setRewardLoadCallback(OnRewardLoad);
-    reward.setRewardShowCallback(OnRewardShow);
-    reward.setRewardFailCallback(OnRewardFail);
-    reward.setRewardCompleteCallback(OnRewardComplete);
-    reward.setRewardSkipCallback(OnRewardSkip);
-    reward.setRewardCloseCallback(OnRewardClose);
+// If success,
+onConsentInfoUpdateSuccess: () {
+      // Check if the consent form is available
+      googleGDPRConsent.isConsentFormAvailable().then((value) {
+        if (value) {
+          // Load the Consent Form
+          googleGDPRConsent.loadForm();
+        }
+      });
+    }
+
+onConsentInfoUpdateFailure: (String errorDescription) {
+      print(errorDescription);
+    }
 ...
-    void OnRewardLoad()
-    {
-        Debug.Log("OnRewardLoad Deletgate Callback Complate!!!");
-    }
 
-    void OnRewardShow()
-    {
-        Debug.Log("OnRewardShow Deletgate Callback Complate!!!");
-    }
-
-    void OnRewardFail()
-    {
-        Debug.Log("OnRewardFail Deletgate Callback Complate!!!");
-    }
-
-    void OnRewardComplete()
-    {
-        Debug.Log("OnRewardComplete Deletgate Callback Complate!!!");
-    }
-
-    void OnRewardSkip()
-    {
-        Debug.Log("OnRewardSkip Deletgate Callback Complate!!!");
-    }
-
-    void OnRewardClose()
-    {
-        Debug.Log("OnRewardClose Deletgate Callback Complate!!!");
-    }
 ```
-### 4. Plugin Function
-#### 4.1 Banner
 
-*Banner ads are handled through BidmadBanner and this is a list of functions for that.
+3. Load Form
 
-Function|Description
----|---
-public BidmadBanner(string zoneId, float _y)|This is the BidmadBanner constructor. set the ZoneId and banner height position value (y).
-public BidmadBanner(string zoneId, float _x, float _y)|This is the BidmadBanner constructor, set the ZoneId and banner position x,y.(Only Android support)
-public void setRefreshInterval(int time)|Set the banner refresh cycle.(60s~120s)
-public void removeBanner()|Remove the exposed banner.
-public void load()|Request an ad with the ZoneId entered in the constructor.
-public void pauseBanner()|Banner ads are stopped. It is mainly called when the OnPause event occurs. Only Android is supported.
-public void resumeBanner()|Restart banner ads. It is mainly called when the OnResume event occurs. Only Android is supported.
-public void hideBannerView()|Hide the banner View. 
-public void showBannerView()|Show the banner View.
-public void setBannerLoadCallback(Action callback)|If an Action is registered, the registered Action is executed when the banner is loaded.
-public void setBannerFailCallback(Action callback)|If an Action is registered, the registered Action is executed when the banner load through ZoneId fails.
-public void setBannerClickCallback(Action callback)|If an Action is registered, the registered Action is executed when a banner click event occurs.
+   Bring up the form set up by Funding Choices.<br>
+   If you receive a successful response, it is recommended to call getConsentStatus to check if the user's consent is required, and then display a pop-up.
 
-#### 4.2 Interstitial
+```java
+googleGDPRConsent.loadForm();
+....
+// Consent Form Loading Successful
+onConsentFormLoadSuccess: () {
+      // Check if the GDPR Consent is needed
+      googleGDPRConsent.getConsentStatus().then((value) {
+        switch (value) {
+          // GDPR Consent is needed
+          case 1 :
+            // Displaying GDPR Consent Form
+            googleGDPRConsent.showForm();
+            break;
+          case 0 :
+            print('BIDMAD_UMPConsentStatusUnknown');
+            break;
+          case 2 :
+            print('BIDMAD_UMPConsentStatusNotRequired');
+            break;
+          case 3 :
+            print('BIDMAD_UMPConsentStatusObtained');
+            break;
+          default:
+            print('BIDMAD_UMPConsentStatusUnknown');
+            break;
+        }
+      });
+    }, 
+....
+onConsentFormLoadFailure: (String errorDescription) {
+      print(errorDescription);
+    }, 
+```
 
-*Interstitial ads are handled through BidmadInterstitial, which is a list of functions for this.
+4. Show Popup
 
-Function|Description
----|---
-public BidmadInterstitial(string zoneId)|This is the BidmadInterstitial constructor, Set the ZoneId
-public void load()|Request an ad with the ZoneId entered in the constructor.
-public void show()|Display the loaded advertisement.
-public bool isLoaded()|Check if the ad is loaded.
-public void setInterstitialLoadCallback(Action callback)|If an action is registered, the registered action is executed when the interstitial ad is loaded.
-public void setInterstitialShowCallback(Action callback)|If an action is registered, the registered action is executed when the interstitial ad is shown.
-public void setInterstitialFailCallback(Action callback)|If an Action is registered, the registered Action is executed when the load of interstitial ad through ZoneId fails.
-public void setInterstitialCloseCallback(Action callback)|If an action is registered, the registered action is executed when the interstitial ad is closed.
+   Pops up a form to obtain consent from the user.
 
-#### 4.3 Reward
+```java
+googleGDPRConsent.showForm();
+....
+onConsentFormDismissed: (String errorDescription) {
+      print(errorDescription);
+    }, 
+....
+```
 
-*Rewarded ads are processed through BidmadBanner, and this is a list of functions for this.
+*Testing<br>
+If testing is needed, set the debugging mode by calling setDebug(TEST-DEVICE-HASHED-ID, isEEA).<br>
+TEST-DEVICE-HASHED-ID can be checked in Log. <br>
 
-Function|Description
----|---
-public BidmadReward(string zoneId)|This is the BidmadReward constructor, Set the ZoneId
-public void load()|Request an ad with the ZoneId entered in the constructor.
-public void show()|Display the loaded advertisement.
-public bool isLoaded()|Check if the ad is loaded.
-public void setRewardLoadCallback(Action callback)|If an action is registered, the registered action is executed when the reward ad is loaded.
-public void setRewardShowCallback(Action callback)|If an action is registered, the registered action is executed when the reward ad is shown.
-public void setRewardFailCallback(Action callback)|If an Action is registered, the registered Action is executed when the load of reward ad through ZoneId fails.
-public void setRewardCompleteCallback(Action callback)|If an Action is registered, the registered Action is executed when the reward payment criteria of the reward ad are met.
-public void setRewardSkipCallback(Action callback)|If an Action is registered, the registered Action is executed when the reward payment standard of the reward ad is not met.
-public void setRewardCloseCallback(Action callback)|If an action is registered, the registered action is executed when the reward ad is closed.
+iOS: <UMP SDK> To enable debug mode for this device, set: UMPDebugSettings.testDeviceIdentifiers = @[ @"TEST DEVICE UNIQUE ID" ];
+AOS: UserMessagingPlatform: Use new ConsentDebugSettings.Builder().addTestDeviceHashedId("TEST-DEVICE-HASHED-ID") to set this as a debug device.
 
-#### 4.4 iOS14 AppTrackingTransparencyAuthorization
+You can reset the test result by calling the reset function.
 
-*AppTrackingTransparencyAuthorization functions are provided through BidmadCommon.
+```java
+common.initGDPRChannel().then((value) {
+    String _channelNm = value;
+    googleGDPRConsent = FlutterBidmadGDPRforGoogle(channelName: _channelNm);
+    ...
+    googleGDPRConsent.reset();
+    googleGDPRConsent.setDebug('TEST-DEVICE-HASHED-ID', true);
+    ...
+    googleGDPRConsent.requestConsentInfoUpdate();
+```
 
-Function|Description
----|---
-public static void reqAdTrackingAuthorization(Action<BidmadTrackingAuthorizationStatus> callback)| App Tracking Transparency Displays the approval request popup and passes the result to the callback.
-public static void setAdvertiserTrackingEnabled(bool enable)| Set the result for app tracking transparency approval request pop-up consent/rejection obtained with a function other than reqAdTrackingAuthorization.
-public static bool getAdvertiserTrackingEnabled()| Set app tracking transparency approval request popup inquires the result of consent/rejection.
+------
 
-----
-### Reference
+### GDPR Interface
 
-- [GDPR Guide](https://github.com/bidmad/Bidmad-Unity/wiki/Unity-GDPR-Guide-%5BENG%5D)
+This is an interface to the GDPR provided by other ad networks excluding Google (Admob / Admanager).<br>
+In other ad networks, the interface is configured to deliver the value of the user consent result (agree / disagree) to the SDK when requesting an advertisement.<br>The GDPR Interface provided by Bidmad delivers the result of user consent to each Ad Network's SDK.
+
+If you want to use the GDPR Interface, develop a pop-up to obtain user consent and then call the GDPR Interface according to the pop-up result.
+
+```java
+FlutterBidmadCommon common = FlutterBidmadCommon();
+...
+common.setUseArea(true); // true is EEA, false is not EEA
+common.setGDPRSetting(true); // true is Consent, false is no consent
+common.getGDPRSetting(); //Get user GDPR consent result, GDPRConsentStatus[YES(1),NO(0),UNKWON(-1),UNUSE(-2)]
+```
