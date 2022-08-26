@@ -1,10 +1,11 @@
 # Index
-- [BidmadSDK(Android)](https://github.com/bidmad/Bidmad-Android)
-- [BidmadSDK(iOS)](https://github.com/bidmad/Bidmad-iOS)
-- [BidmadSDK(Unity)](https://github.com/bidmad/Bidmad-Unity)
-- [BidmadSDK(Cocos2dx)](https://github.com/bidmad/Bidmad-Cocos2dx)
-- [BidmadSDK(Flutter)](https://github.com/bidmad/Bidmad-Flutter)
-- [BidmadSDK(Unreal)](https://github.com/bidmad/Bidmad-Unreal)
+#### BidmadSDK
+- [Android](https://github.com/bidmad/Bidmad-Android)
+- [iOS](https://github.com/bidmad/Bidmad-iOS)
+- [Flutter](https://github.com/bidmad/Bidmad-Flutter)
+- [Unity](https://github.com/bidmad/Bidmad-Unity)
+- [Cocos2dx](https://github.com/bidmad/Bidmad-Cocos2dx)
+- [Unreal](https://github.com/bidmad/Bidmad-Unreal)
 <!--
 1. [SDK Download](https://github.com/bidmad/SDK/wiki/SDK)
 2. Android Notice
