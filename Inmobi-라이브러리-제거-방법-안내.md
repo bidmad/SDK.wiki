@@ -18,6 +18,19 @@ Cocos2dx(Andorid) : 2.1.0 버전 이하<br>
 [Unreal 최신버전 확인하러 가기](https://github.com/bidmad/Bidmad-Unreal)<br>
 [Cocos2dx 최신버전 확인하러 가기](https://github.com/bidmad/Bidmad-Cocos2dx)<br>
 
+<details>
+<summary>Google PlayStore 정책 원문</summary>
+<div markdown="1">
+2023년 12월 3일 자정(UTC)부터 <a href="https://support.google.com/googleplay/android-developer/answer/10144311">사용자 데이터 정책</a>을 준수하지 않는 SDK 버전이 포함된 새로운 앱 출시 버전은 출시에서 차단될 수 있습니다.<br> 
+SDK 제공업체에서 제공하는 경우 정책을 위반하는 코드가 포함되지 않고 정책을 준수하는 버전의 SDK로 업그레이드하거나 앱에서 이 SDK를 삭제하는 것이 좋습니다.<br>
+
+SDK 제공업체에 따르면 10.1.1 버전으로 업그레이드하거나 SDK 제공업체에 문의하여 적합한 이후 버전을 사용할 수 있는지 확인하는것이 좋습니다.<br>
+Google은 서드 파티 소프트웨어를 보증하거나 추천할 수 없습니다.<br>
+
+조치 필요: 정책을 준수하는 새 버전을 업로드하고 정책을 준수하지 않는 버전을 비활성화하세요.<br>
+</div>
+</details>
+
 ------
 
 ### Native 플랫폼에서 Inmobi 라이브러리 제거 방법
