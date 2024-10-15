@@ -13,14 +13,14 @@
 App Key 는 앱이 ADOP Insight에 추가될 때 앱에 할당되는 고유한 ID 번호입니다. App Key 는 앱을 식별하고 그에 따라 광고를 로드하는 데 사용됩니다.
 
 > [!IMPORTANT]
-> **Appkey가 AppDomain으로 변경**되어 아래 기재된 버전부터는 App key는 사용되지 않습니다.<br>
+> **Appkey가 AppDomain으로 변경**되어 아래 기재된 버전부터는 App key는 사용되지 않습니다.<br><br>
 > Android : 3.18.0 <br>
 > iOS : 6.11.0 <br>
 > Flutter : 1.11.0 <br>
 > ReactNative : 0.10.0 <br>
 > Unity : 3.8.0 <br>
 > Unreal : 1.8.0 <br>
-> Cocos2dx : 2.4.0 <br>
+> Cocos2dx : 2.4.0 <br><br>
 > **AppDomain 발급을 받으시려면 테크랩스 플랫폼 사업부 운영팀에 연락 부탁 드립니다.**<br>
 
 ## App Key from ADOP Insight
