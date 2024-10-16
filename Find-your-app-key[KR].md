@@ -12,7 +12,17 @@
 # App Domain 찾기
 App Domain는 Insight 계정이 발급되면 확인하실 수 있으며, 해당 값이 없는 경우 광고를 요청할 수 없습니다.
 
-## App Key from ADOP Insight
+> [!IMPORTANT]
+> **Appkey가 AppDomain으로 변경**되어 아래 기재된 버전부터는 App Domain을 반드시 사용해야 합니다.<br><br>
+> Android : 3.18.0 이상 <br>
+> iOS : 6.11.0 이상 <br>
+> Flutter : 1.11.0 이상 <br>
+> ReactNative : 0.10.0 이상 <br>
+> Unity : 3.8.0 이상 <br>
+> Unreal : 1.8.0 이상 <br>
+> Cocos2dx : 2.4.0 이상 <br>
+
+## App Domain from Insight
 1. [insight.adop.cc](https://insight.adop.cc) 에 로그인하세요
 2. "나의 정보" 를 클릭하세요
 ![Click_My_Info](https://i.imgur.com/yBJ9aXU.jpg)
@@ -28,13 +38,13 @@ App Key 는 앱이 Insight에 추가될 때 앱에 할당되는 고유한 ID 번
 
 > [!IMPORTANT]
 > **Appkey가 AppDomain으로 변경**되어 아래 기재된 버전부터는 App key는 사용되지 않습니다.<br><br>
-> Android : 3.18.0 <br>
-> iOS : 6.11.0 <br>
-> Flutter : 1.11.0 <br>
-> ReactNative : 0.10.0 <br>
-> Unity : 3.8.0 <br>
-> Unreal : 1.8.0 <br>
-> Cocos2dx : 2.4.0 <br><br>
+> Android : 3.18.0 미만 <br>
+> iOS : 6.11.0 미만 <br>
+> Flutter : 1.11.0 미만 <br>
+> ReactNative : 0.10.0 미만 <br>
+> Unity : 3.8.0 미만 <br>
+> Unreal : 1.8.0 미만 <br>
+> Cocos2dx : 2.4.0 미만 <br>
 
 ## App Key from ADOP Insight
 1. [insight.adop.cc](https://insight.adop.cc) 에 로그인하세요
