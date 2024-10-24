@@ -38,13 +38,13 @@ App Key 는 앱이 Insight에 추가될 때 앱에 할당되는 고유한 ID 번
 
 > [!IMPORTANT]
 > **Appkey가 AppDomain으로 변경**되어 아래 기재된 버전부터는 App key는 사용되지 않습니다.<br><br>
-> Android : 3.18.0 미만 <br>
-> iOS : 6.11.0 미만 <br>
-> Flutter : 1.11.0 미만 <br>
-> ReactNative : 0.10.0 미만 <br>
-> Unity : 3.8.0 미만 <br>
-> Unreal : 1.8.0 미만 <br>
-> Cocos2dx : 2.4.0 미만 <br>
+> Android : 3.18.0 이상 <br>
+> iOS : 6.11.0 이상 <br>
+> Flutter : 1.11.0 이상 <br>
+> ReactNative : 0.10.0 이상 <br>
+> Unity : 3.8.0 이상 <br>
+> Unreal : 1.8.0 이상 <br>
+> Cocos2dx : 2.4.0 이상 <br>
 
 ## App Key from ADOP Insight
 1. [insight.adop.cc](https://insight.adop.cc) 에 로그인하세요
