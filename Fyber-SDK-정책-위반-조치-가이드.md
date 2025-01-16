@@ -15,7 +15,7 @@
 ## Unity
 - Assets/Bidmad/Editor > OBHDependencies.xml에서 아래 Fyber SDK 선언을 제거 합니다.
 
-   <androidPackage spec="com.adop.sdk.adapter:fyber:8.2.3.4"/> //연동 시기에 따라 Fyber 버전은 다를 수 있습니다.
+   \<androidPackage spec="com.adop.sdk.adapter:fyber:8.2.3.4"/> //연동 시기에 따라 Fyber 버전은 다를 수 있습니다.
 
 ## Cocos2dx
 - proj.android/app > bidmad.gradle에서 아래 Fyber SDK 선언을 제거 합니다.
