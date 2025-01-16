@@ -1,4 +1,4 @@
-# 2025.01.14부터 발생한 Fyber SDK 관련 PlayStore 정책 위반 조치 안내
+# 2025.01.14 Fyber SDK 관련 PlayStore 정책 위반 조치 안내
 아래 내용을 참고하시어 플랫폼에 맞게 Fyber SDK 선언을 제거 부탁 드립니다.
 
 ## Android(Native)
