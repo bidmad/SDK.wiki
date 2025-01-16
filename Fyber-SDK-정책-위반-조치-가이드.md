@@ -3,7 +3,7 @@
 우선, 아래 내용을 참고하시어 Fyber SDK 선언을 제거 부탁 드립니다.
 
 ## Android(Native)
-- build.gradl에서 아래 Fyber SDK 선언을 제거 합니다.
+- build.gradle에서 아래 Fyber SDK 선언을 제거 합니다.
 
    implementation 'com.adop.sdk.adapter:fyber:8.2.3.4' //연동 시기에 따라 Fyber 버전은 다를 수 있습니다.
 
